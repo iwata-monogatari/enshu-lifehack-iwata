@@ -56,8 +56,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/rent-house/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/sell-house/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/vacant-house/</loc></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/about-iwata/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/about-iwata/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/disaster-risk/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/moving-decided/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/school-districts/</loc><lastmod>2026-11-11</lastmod></url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/cover.svg</image:loc><image:title>磐田市のふるさと寄附金｜年内扱いは12月31日入金分まで、お礼の品は市外在住で8,000円以上、ワンストップは翌年1月10日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261128-iwata-kizon-jutaku-shutoku-hojo/</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261128-iwata-kizon-jutaku-shutoku-hojo/cover.svg</image:loc><image:title>磐田市の既存住宅取得等事業費補助金｜若者・子育て世帯は上限150万円、中古戸建は購入費の1割＋リフォーム費の半額</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-hitorioya-jiritsu-shien/</loc><lastmod>2026-11-27</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-hitorioya-jiritsu-shien/cover.svg</image:loc><image:title>磐田市のひとり親家庭自立支援給付金｜教育訓練は受講料の60％、資格の修業中は月10万円（非課税世帯）を最長4年</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-iju-shugyo-shienkin/</loc><lastmod>2026-11-27</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-iju-shugyo-shienkin/cover.svg</image:loc><image:title>磐田市の移住・就業支援金｜世帯100万円・単身60万円、18歳未満1人につき100万円加算で1世帯最大400万円、申請は2027年1月15日まで</image:title></image:image></url>
