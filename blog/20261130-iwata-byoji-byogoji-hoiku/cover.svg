@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f5ef"/><stop offset="1" stop-color="#cfe9d8"/></linearGradient></defs>
+<rect width="760" height="760" fill="url(#g)"/>
+<path d="M0 640 Q190 590 380 640 T760 640 V760 H0 Z" fill="#2e7d6b" opacity="0.28"/>
+<path d="M0 680 Q190 635 380 680 T760 680 V760 H0 Z" fill="#2e7d6b" opacity="0.48"/>
+<rect x="96" y="120" width="568" height="430" rx="26" fill="#ffffff"/>
+<rect x="140" y="160" width="190" height="40" rx="20" fill="#2e7d6b"/>
+<text x="235" y="188" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">子育て・学び</text>
+<text x="140" y="258" font-family="Meiryo, sans-serif" font-size="35" font-weight="bold" fill="#222222">磐田市 病児・病後児保育</text>
+<text x="140" y="306" font-family="Meiryo, sans-serif" font-size="35" font-weight="bold" fill="#222222">病気の日に預けられる先</text>
+<text x="140" y="376" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">対象は<tspan fill="#e8873a" font-weight="bold">小学6年生</tspan>まで</text>
+<text x="140" y="418" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">料金は1日<tspan fill="#e8873a" font-weight="bold">1,000円</tspan>・半日500円</text>
+<text x="140" y="460" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">利用は<tspan fill="#e8873a" font-weight="bold">事前登録</tspan>と医師の診断から</text>
+<text x="380" y="716" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="19" fill="#1f5a4d">磐田ライフハック iwata.enshu-lifehack.com</text>
+</svg>
