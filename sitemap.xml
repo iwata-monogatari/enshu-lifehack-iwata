@@ -29,14 +29,14 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/end-of-life/inherited-house/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/end-of-life/pension-inheritance/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/end-of-life/property-tax-inheritance/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/child-allowance/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/child-vaccination/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/childbirth/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/infant-health-check/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/marriage/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-school/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/parenting-support/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/parenting-support/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/pregnancy/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-11-17</lastmod></url>
@@ -50,7 +50,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/build-house/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/buy-house/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/housing/clean-parents-house/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/housing/clean-parents-house/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/earthquake-demolition/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/municipal-housing/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/housing/rent-house/</loc></url>
@@ -64,7 +64,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/transportation/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/living-soon/want-to-live/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/</loc></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/bulk-garbage-cleaning/</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/bulk-garbage-cleaning/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/dog-ownership-change/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/move-out-notice/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/moving-out/moving-away/</loc></url>
@@ -193,7 +193,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/start-living/bulky-garbage-dropoff/</loc>
 
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-30</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261130-iwata-byoji-byogoji-hoiku/</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261130-iwata-byoji-byogoji-hoiku/cover.svg</image:loc><image:title>磐田市の病児・病後児保育｜対象は小学6年生まで、利用料は1日1,000円・半日500円、利用は事前登録と医師の診断から</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/cover.svg</image:loc><image:title>磐田市のふるさと寄附金｜年内扱いは12月31日入金分まで、お礼の品は市外在住で8,000円以上、ワンストップは翌年1月10日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261128-iwata-kizon-jutaku-shutoku-hojo/</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261128-iwata-kizon-jutaku-shutoku-hojo/cover.svg</image:loc><image:title>磐田市の既存住宅取得等事業費補助金｜若者・子育て世帯は上限150万円、中古戸建は購入費の1割＋リフォーム費の半額</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-hitorioya-jiritsu-shien/</loc><lastmod>2026-11-27</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261127-iwata-hitorioya-jiritsu-shien/cover.svg</image:loc><image:title>磐田市のひとり親家庭自立支援給付金｜教育訓練は受講料の60％、資格の修業中は月10万円（非課税世帯）を最長4年</image:title></image:image></url>
@@ -421,7 +422,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261105-iwata-tsunami-tower-height/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261105-iwata-tsunami-tower-height/cover.jpg</image:loc><image:title>磐田市の津波避難タワー｜避難できる高さはどこで分かる？</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261105-iwata-child-abuse-consultation-189/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261105-iwata-child-abuse-consultation-189/cover.jpg</image:loc><image:title>磐田市の児童虐待相談｜確信がなくても189に電話できる？</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261104-fuhachimangu-sculptures/</loc><lastmod>2026-11-04</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261104-fuhachimangu-sculptures/cover.jpg</image:loc><image:title>府八幡宮所蔵彫刻群とは｜磐田に伝わる神像と面など7点</image:title></image:image></url>
-  <url><loc>https://iwata.enshu-lifehack.com/blog/20261104-iwata-child-club-64-hours/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261104-iwata-child-club-64-hours/cover.jpg</image:loc><image:title>磐田市の放課後児童クラブ｜月64時間未満でも申請できる？</image:title></image:image></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261104-iwata-child-club-64-hours/</loc><lastmod>2026-11-18</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261104-iwata-child-club-64-hours/cover.jpg</image:loc><image:title>磐田市の放課後児童クラブ｜月64時間未満でも申請できる？</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261103-iwata-demolition-property-tax/</loc><lastmod>2026-11-03</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261103-iwata-demolition-property-tax/cover.jpg</image:loc><image:title>磐田市の空き家解体と固定資産税｜年末前の判断材料</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261103-iwata-end-of-life-note-letter/</loc><lastmod>2026-11-03</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261103-iwata-end-of-life-note-letter/cover.jpg</image:loc><image:title>磐田市の終活ノートとレター｜配布方法の違い</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261102-iwata-nenkin-deduction-certificate/</loc><lastmod>2026-11-02</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261102-iwata-nenkin-deduction-certificate/cover.jpg</image:loc><image:title>磐田市の国民年金控除証明書｜年末調整前の準備</image:title></image:image></url>
