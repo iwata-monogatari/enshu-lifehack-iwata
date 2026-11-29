@@ -431,3 +431,90 @@ body.hub.home .hero-visual figcaption{margin:6px 2px 0;font-size:12px;color:#5f6
 
 /* Purpose-specific reading links */
 .discovery-links{max-width:1040px;margin:24px auto;padding:20px;border:1px solid #d5ddd7;border-radius:8px;background:#f7faf7;color:#202a24}.discovery-links h2{font-size:1.25rem;margin:0 0 10px}.discovery-links p{margin:0 0 10px}.discovery-links ul{margin:0;padding-left:22px}.discovery-links li{margin:6px 0}.discovery-links a{display:inline-block;padding:8px 2px;color:#245441;text-decoration:underline;line-height:1.6;overflow-wrap:anywhere}
+
+/* Photo navigation and guide illustrations */
+.local-finder {
+  --ink: #173c39;
+  --paper: #fff;
+  margin: clamp(1.25rem, 3vw, 2.5rem) 0;
+  color: var(--ink);
+}
+.local-finder .finder-utilities {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+  margin: 0 0 1.25rem; padding: .8rem 0;
+  border-block: 1px solid #cbd9d5;
+}
+.finder-utilities a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: .45rem 1rem; border: 1px solid #b6cbc3;
+  border-radius: 2rem; background: var(--paper); color: var(--ink);
+  font-size: 1rem; line-height: 1.4; font-weight: 650; text-decoration: none;
+}
+.finder-utilities a:first-child {background: var(--ink); color: white; border-color: var(--ink)}
+.local-finder h2 {margin: 0 0 .85rem; padding: 0; border: 0; color: var(--ink); font-size: clamp(1.45rem,3.2vw,2.15rem); line-height: 1.35}
+.finder-photos {display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: clamp(.55rem,1.5vw,1rem)}
+.finder-photos .finder-card {
+  display: grid; align-content: end; position: relative; isolation: isolate; overflow: hidden;
+  min-width: 0; min-height: clamp(12.25rem,21vw,18rem); padding: clamp(.9rem,1.8vw,1.4rem);
+  border: 0; border-radius: .9rem; background: #234540; color: #fff;
+  text-decoration: none; box-shadow: 0 3px 12px #172f2919;
+}
+.finder-card::before {content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg,transparent 20%,rgba(9,25,24,.45) 52%,rgba(7,21,20,.94) 100%)}
+.finder-card img {position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; max-width: none; object-fit: cover; border-radius: 0}
+.finder-card strong {display: block; color: inherit; font-size: clamp(1.1rem,1.9vw,1.55rem); line-height: 1.45}
+.finder-card small {display:block; color: #fff; font-size: .875rem; line-height: 1.5}
+.finder-card:hover strong, .finder-utilities a:hover {text-decoration: underline; text-underline-offset: .2em}
+.local-finder a:focus-visible, .guide-photo a:focus-visible, .local-finder summary:focus-visible {outline: 3px solid #146caf; outline-offset: 3px}
+.local-finder .photo-credits {margin: .5rem 0 0; padding: 0; background: transparent; border: 0; box-shadow: none}
+.photo-credits summary {cursor: pointer; width: fit-content; padding: .45rem .1rem; color: #445b54; font-size: .875rem}
+.photo-credits ul {margin: .25rem 0 .75rem; padding-inline-start: 1.4rem; font-size: .875rem; line-height: 1.7; overflow-wrap: anywhere}
+main figure.guide-photo {
+  display: grid; grid-template-columns: minmax(7rem, 12rem) 1fr; align-items: center; gap: 1rem;
+  max-width: 48rem; margin: 1rem 0; padding: .5rem; background: #f1f6f3; color: #234239; border: 1px solid #cbd9d3; border-radius: .8rem;
+}
+main figure.guide-photo img {display: block; width: 100%; height: auto; max-height: 9rem; object-fit: cover; border-radius: .45rem}
+main figure.guide-photo figcaption {position: static; inset:auto; margin:0; padding: .3rem; background: transparent; color: inherit; text-align: start; font-size: .875rem; line-height: 1.55; overflow-wrap: anywhere}
+main figure.guide-photo figcaption strong {display:block; font-size:1.05rem; margin-bottom:.25rem}
+main figure.guide-photo figcaption a, .photo-credits a {color:#24594a; text-decoration:underline}
+main :is(.breadcrumb,.breadcrumbs) {overflow-wrap:anywhere}
+main :is(.toc,.portal-toc,.utility-nav) a:focus-visible {outline: 3px solid #146caf; outline-offset: 2px}
+@media (max-width: 680px) {
+  .finder-photos {grid-template-columns: repeat(2,minmax(0,1fr))}
+  .finder-photos .finder-card {min-height: 10.5rem}
+  .finder-photos .finder-card:first-child {grid-column: 1 / -1; min-height: 12.5rem}
+  .local-finder .finder-utilities {gap: .4rem}
+  .finder-utilities a {flex: 1 1 42%; padding: .4rem .55rem}
+  main figure.guide-photo {grid-template-columns: minmax(5rem, 32%) 1fr; gap:.4rem}
+}
+@media (max-width: 350px) {
+  .finder-photos {grid-template-columns: 1fr}
+}
+
+/* Give the regional cover a consistent photo-first composition. */
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) {
+  display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); align-items:center;
+  gap:clamp(1rem,3.5vw,3.5rem); padding:clamp(1rem,2.6vw,2.4rem);
+  border:1px solid #cfddd7; border-radius:1.25rem; background:#f4f8f5; color:#183d37;
+}
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) h1 {
+  margin:.4rem 0 .65rem; color:#173f38; font-size:clamp(1.9rem,3.6vw,3.3rem); line-height:1.22; letter-spacing:-.035em;
+}
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figure {margin:0; min-width:0; width:100%; max-width:none; height:auto; overflow:hidden; border-radius:.75rem; background:#fff; color:#2d433c}
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figure img {display:block; width:100%; height:clamp(13rem,22vw,19rem); object-fit:cover}
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figcaption {position:static; margin:0; padding:.4rem .65rem; background:#fff; color:#374a42; font-size:.8rem; line-height:1.5}
+body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figcaption a {color:#275647}
+@media(max-width:700px) {
+  body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) {display:flex; flex-direction:column; align-items:stretch; gap:.85rem; padding:1rem}
+  body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figure {order:-1}
+  body:has(.local-finder) main :is(.home-hero,.refresh-hero,.kosai-photo-hero,.kikugawa-home-hero,.enrich-hero,.iwata-cover) figure img {height:clamp(9rem,35vw,14rem)}
+}
+
+/* Reading and keyboard navigation on the guide pages. */
+main :is(.toc,.portal-toc,.utility-nav,.guide-toc) a {text-underline-offset:.2em}
+main :is(.toc,.portal-toc,.guide-toc) li + li {margin-block-start:.35em}
+main :is(.toc,.portal-toc,.guide-toc) a {display:inline-block;padding-block:.25em}
+main details > summary {cursor:pointer;text-underline-offset:.2em}
+main :where(a,button,input,summary):focus-visible {outline:3px solid #186a99;outline-offset:3px}
+@media (prefers-reduced-motion:reduce) {
+  .local-finder *, .finder-card::before {transition:none}
+}
