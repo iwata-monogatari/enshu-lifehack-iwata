@@ -1,0 +1,92 @@
+name: Notify IndexNow of updated pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - '.github/workflows/indexnow-updates.yml'
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify participating search engines
+        env:
+          SITE_HOST: 'iwata.enshu-lifehack.com'
+          ASSET_ROOT: '.'
+          SITE_KEY: '9aacdc8ce3b94cb9ba20a4b29fe99f59'
+          INITIAL_PATHS: '["/blog/20261023-shishigahana-autumn/"]'
+        shell: python
+        run: |
+          import json
+          import os
+          import subprocess
+          import time
+          import urllib.error
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          
+          host = os.environ['SITE_HOST']
+          origin = 'https://' + host
+          root = Path(os.environ['ASSET_ROOT'])
+          key = os.environ['SITE_KEY']
+          sitemap = ET.parse(root / 'sitemap.xml')
+          urls = set()
+          with open(os.environ['GITHUB_EVENT_PATH']) as event_file:
+              event = json.load(event_file)
+          before = event.get('before')
+          if before and before.strip('0'):
+              changed = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', before, 'HEAD']).decode().split('\0')
+              changed = set(filter(None, changed))
+              for loc in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc'):
+                  url = (loc.text or '').strip()
+                  parts = urlsplit(url)
+                  if parts.scheme != 'https' or parts.netloc != host or parts.query or parts.fragment:
+                      continue
+                  path = parts.path.lstrip('/')
+                  choices = [root / path / 'index.html']
+                  if path and not path.endswith('/'):
+                      choices.extend([root / path, root / (path + '.html')])
+                  if any(p.as_posix() in changed for p in choices):
+                      urls.add(url)
+              installed = subprocess.check_output(['git', 'diff', '--diff-filter=A', '--name-only', before, 'HEAD', '--', '.github/workflows/indexnow-updates.yml']).strip()
+              if installed:
+                  urls.update(origin + p for p in json.loads(os.environ['INITIAL_PATHS']))
+          if not urls:
+              print('No updated sitemap pages in this push.')
+              raise SystemExit(0)
+          # Workers Builds runs separately. Wait for the deployed ownership file before submitting.
+          for attempt in range(24):
+              try:
+                  with urllib.request.urlopen(origin + '/' + key + '.txt', timeout=12) as response:
+                      if response.read(512).decode().strip() == key:
+                          break
+              except (OSError, UnicodeError):
+                  pass
+              time.sleep(10)
+          else:
+              raise RuntimeError('The production ownership file is not available.')
+          endpoint = 'https://api.indexnow.org/indexnow'
+          ordered = sorted(urls)
+          for offset in range(0, len(ordered), 10000):
+              batch = ordered[offset:offset + 10000]
+              payload = json.dumps({'host': host, 'key': key, 'urlList': batch}).encode()
+              request = urllib.request.Request(endpoint, data=payload, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      status = response.status
+              except urllib.error.HTTPError as error:
+                  print('IndexNow', error.code, error.read(512).decode(errors='replace'))
+                  raise
+              if status not in (200, 202):
+                  raise RuntimeError('Unexpected response: ' + str(status))
+              print('IndexNow HTTP', status, 'URLs:', len(batch))
+              print('\n'.join(batch))
