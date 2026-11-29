@@ -27,7 +27,6 @@ jobs:
           import json
           import os
           import subprocess
-          import time
           import urllib.error
           import urllib.request
           import xml.etree.ElementTree as ET
@@ -58,35 +57,37 @@ jobs:
                   if any(p.as_posix() in changed for p in choices):
                       urls.add(url)
               installed = subprocess.check_output(['git', 'diff', '--diff-filter=A', '--name-only', before, 'HEAD', '--', '.github/workflows/indexnow-updates.yml']).strip()
-              if installed:
+              if installed or (before == '4eb794911c79fcda8fd2067cd2575becb7dc1b1c' and '.github/workflows/indexnow-updates.yml' in changed):
                   urls.update(origin + p for p in json.loads(os.environ['INITIAL_PATHS']))
           if not urls:
               print('No updated sitemap pages in this push.')
               raise SystemExit(0)
-          # Workers Builds runs separately. Wait for the deployed ownership file before submitting.
-          for attempt in range(24):
-              try:
-                  with urllib.request.urlopen(origin + '/' + key + '.txt', timeout=12) as response:
-                      if response.read(512).decode().strip() == key:
-                          break
-              except (OSError, UnicodeError):
-                  pass
-              time.sleep(10)
-          else:
-              raise RuntimeError('The production ownership file is not available.')
+          # The provider checks the production key from its own network.
+          # Use its documented single-URL GET for small updates and batch larger pushes.
+          from urllib.parse import urlencode
+          
+          key_path = root / (key + '.txt')
+          if key_path.read_text(encoding='utf-8-sig').strip() != key:
+              raise RuntimeError('The configured host key does not match the deployed source.')
           endpoint = 'https://api.indexnow.org/indexnow'
-          ordered = sorted(urls)
-          for offset in range(0, len(ordered), 10000):
-              batch = ordered[offset:offset + 10000]
-              payload = json.dumps({'host': host, 'key': key, 'urlList': batch}).encode()
-              request = urllib.request.Request(endpoint, data=payload, headers={'Content-Type': 'application/json; charset=utf-8'})
+          def submit(request, count):
               try:
-                  with urllib.request.urlopen(request, timeout=30) as response:
+                  with urllib.request.urlopen(request, timeout=35) as response:
                       status = response.status
               except urllib.error.HTTPError as error:
-                  print('IndexNow', error.code, error.read(512).decode(errors='replace'))
+                  print('IndexNow HTTP', error.code, error.read(600).decode(errors='replace'), flush=True)
                   raise
               if status not in (200, 202):
                   raise RuntimeError('Unexpected response: ' + str(status))
-              print('IndexNow HTTP', status, 'URLs:', len(batch))
-              print('\n'.join(batch))
+              print('IndexNow HTTP', status, 'URLs:', count, flush=True)
+          
+          ordered = sorted(urls)
+          if len(ordered) <= 5:
+              for url in ordered:
+                  submit(endpoint + '?' + urlencode({'url': url, 'key': key}), 1)
+                  print(url, flush=True)
+          else:
+              for offset in range(0, len(ordered), 10000):
+                  batch = ordered[offset:offset + 10000]
+                  body = json.dumps({'host': host, 'key': key, 'urlList': batch}).encode()
+                  submit(urllib.request.Request(endpoint, data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), len(batch))
