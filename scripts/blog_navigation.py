@@ -82,7 +82,14 @@ def consultation_block(post):
     title, description, label = COPY[topic]
     query = urlencode({'utm_source': 'iwata-lifehack', 'utm_medium': 'referral',
                        'utm_campaign': 'article-consultation', 'utm_content': post['slug']})
-    href = 'https://fudosan.atawi.link/lp/' + topic + '/?' + query + '#sample'
+    href = 'https://fudosan.atawi.link/karte/sample/?' + query
+    if post['slug'] == '20260829-akiya-bank-vs-okoshi-project':
+        title = '空き家バンクを活用した、磐田市の売却事例'
+        description = '約10年間空き家だった実家について、相談事情・担当者の対応・確認できる結果を紹介しています。制度の説明と個別の売却結果は分けてご覧ください。'
+        label = '長期間空き家だった実家の売却事例を見る'
+        href = 'https://baikyaku.atawi.link/cases/iwata-long-vacant-home?' + query
+    else:
+        label = '事実・推定・次の調査を分けた実家カルテの見本を見る'
     return ('<!-- BLOG_CONSULTATION:START --><aside class="post-consultation" aria-labelledby="post-consultation-title">'
             '<p class="post-consultation-label">運営会社・富士ヶ丘サービスの不動産相談</p>'
             '<h2 id="post-consultation-title">%s</h2><p>%s</p>'

@@ -27,7 +27,7 @@ class NavigationTests(unittest.TestCase):
                 if post['slug'] in nav.CONSULTATIONS:
                     block = re.search(r'<!-- BLOG_CONSULTATION:START -->(.*?)<!-- BLOG_CONSULTATION:END -->', src, re.S)[1]
                     self.assertEqual(block.count('<a '), 1)
-                    self.assertIn('#sample', block)
+                    self.assertRegex(block, r'https://(?:fudosan\.atawi\.link/karte/sample/|baikyaku\.atawi\.link/cases/iwata-long-vacant-home)')
                     self.assertNotIn('<!-- family-home-referral:start -->', src)
 
     def test_related_links_exist_and_exclude_self(self):
