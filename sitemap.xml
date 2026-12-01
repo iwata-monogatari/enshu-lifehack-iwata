@@ -42,8 +42,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-promotion/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/mental-health-consulting/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/night-holiday-medical/</loc></url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261202-iwata-ningen-dock-josei/</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261202-iwata-ningen-dock-josei/cover.svg</image:loc><image:title>磐田市の一日人間ドック助成｜国保・後期高齢者が対象で助成は一律17,000円、自己負担は19,000円から、受診は令和9年3月31日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261201-iwata-kamiomutsu-josei/</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261201-iwata-kamiomutsu-josei/cover.svg</image:loc><image:title>磐田市の高齢者等紙おむつ購入費助成｜上限は要介護4以上で年6万円・要介護3以下で年3万円、所得割9万円以下の在宅介護が対象</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261130-iwata-byoji-byogoji-hoiku/</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261130-iwata-byoji-byogoji-hoiku/cover.svg</image:loc><image:title>磐田市の病児・病後児保育｜対象は小学6年生まで、利用料は1日1,000円・半日500円、利用は事前登録と医師の診断から</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261129-iwata-furusato-kifukin/cover.svg</image:loc><image:title>磐田市のふるさと寄附金｜年内扱いは12月31日入金分まで、お礼の品は市外在住で8,000円以上、ワンストップは翌年1月10日まで</image:title></image:image></url>
