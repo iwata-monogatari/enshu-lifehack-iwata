@@ -39,7 +39,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/parenting-support/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/pregnancy/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/</loc></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-02</lastmod></url>
@@ -284,7 +284,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/health-medical/vaccinations/</loc>
 
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-05</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261205-iwata-fushin-5ki/</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261205-iwata-fushin-5ki/cover.svg</image:loc><image:title>磐田市の風しん第5期の定期接種｜対象は昭和37年4月2日〜昭和54年4月1日生まれの男性で抗体が不十分な人、接種は令和9年3月31日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261204-iwata-hitorioya-iryo-josei/</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261204-iwata-hitorioya-iryo-josei/cover.svg</image:loc><image:title>磐田市のひとり親家庭等医療費助成｜保険診療の自己負担分を助成、対象は世帯全員の所得税が0円の世帯、有効期間は7月1日から翌年6月30日</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261203-iwata-uturn-shogakukin-henkan/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261203-iwata-uturn-shogakukin-henkan/cover.svg</image:loc><image:title>磐田市のUターン促進奨学金返済支援補助金｜返済額の2分の1・年12万円上限、最長5年、申請は令和9年3月1日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261202-iwata-ningen-dock-josei/</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261202-iwata-ningen-dock-josei/cover.svg</image:loc><image:title>磐田市の一日人間ドック助成｜国保・後期高齢者が対象で助成は一律17,000円、自己負担は19,000円から、受診は令和9年3月31日まで</image:title></image:image></url>
