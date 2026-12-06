@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" data-illustration="iwata-editorial">
+<rect width="760" height="560" fill="#f8f1e9"/>
+<text x="40" y="56" font-family="Meiryo, sans-serif" font-size="26" font-weight="bold" fill="#222222">ブロック塀等の助成額（磐田市・基準額と補助率）</text>
+<rect x="40" y="84" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="122" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">撤去・緊急輸送路沿い｜19,980円/m × 3分の2</text><text x="64" y="152" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">補助額は基準額と工事費の少ない方に補助率を掛ける</text>
+<rect x="40" y="192" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="230" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">撤去・通学路／避難路沿い｜9,200円/m × 2分の1</text><text x="64" y="260" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">10mの撤去なら基準額92,000円、補助額は46,000円</text>
+<rect x="40" y="300" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="338" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">建替・緊急輸送路沿い｜58,380円/m × 3分の2</text><text x="64" y="368" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">撤去のみとなる部分は19,980円/mで計算</text>
+<rect x="40" y="408" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="446" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">建替・通学路沿い｜47,600円/m × 2分の1</text><text x="64" y="476" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">避難路沿いは建て替えの対象外。1,000円未満は切り捨て</text>
+<text x="40" y="536" font-family="Meiryo, sans-serif" font-size="14" fill="#777777">出典：磐田市建築物等耐震改修促進事業費補助金交付要綱（2026年12月6日確認）</text>
+</svg>
