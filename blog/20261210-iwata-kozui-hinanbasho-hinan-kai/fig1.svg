@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" data-illustration="iwata-editorial">
+<rect width="760" height="560" fill="#eef3f6"/>
+<text x="40" y="56" font-family="Meiryo, sans-serif" font-size="26" font-weight="bold" fill="#222222">浸水想定深と避難階の対応（洪水時）</text>
+<rect x="40" y="84" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="122" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">浸水想定外｜1階でよい｜13施設</text><text x="64" y="152" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">城山中学校・磐田北小学校・磐田市総合体育館など</text>
+<rect x="40" y="192" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="230" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">1.0～3.0m｜2階以上へ｜18施設</text><text x="64" y="260" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">磐田南小学校・長野小学校・豊岡中学校など</text>
+<rect x="40" y="300" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="338" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">3.0～5.0m｜3階へ｜5施設</text><text x="64" y="368" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">福田中学校・福田小学校・福田屋内スポーツセンターなど</text>
+<rect x="40" y="408" width="680" height="92" rx="14" fill="#ffffff"/><text x="64" y="446" font-family="Meiryo, sans-serif" font-size="21" fill="#333333">同じ3.0～5.0mでも静岡産業大学（第2体育館）は2階</text><text x="64" y="476" font-family="Meiryo, sans-serif" font-size="15" fill="#777777">一覧に2階と記載。理由は一覧だけでは読めない</text>
+<text x="40" y="536" font-family="Meiryo, sans-serif" font-size="14" fill="#777777">出典：磐田市「洪水時の指定緊急避難場所一覧」（2026年12月10日確認）</text>
+</svg>
