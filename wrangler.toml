@@ -3,7 +3,7 @@
 # /api/search-log のみWorker側で処理し、Analytics Engineへ書き込む(Phase 0計測基盤)。
 # GitHub 連携の Workers Builds が `npx wrangler deploy` でこの設定を読みデプロイする。
 name = "enshu-lifehack-iwata"
-main = "src/worker.js"
+main = "network-worker.mjs"
 compatibility_date = "2025-06-01"
 
 # カスタムドメイン（Cloudflare管理ゾーン enshu-lifehack.com 配下）
@@ -13,6 +13,7 @@ routes = [
 ]
 
 [assets]
+run_worker_first = true
 directory = "."
 binding = "ASSETS"
 # 404 は 404.html を返す。ディレクトリ(/life/housing/)は index.html を自動配信。
