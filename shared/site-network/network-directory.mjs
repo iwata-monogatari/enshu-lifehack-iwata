@@ -1,6 +1,6 @@
 // Public site navigation only. Never reads visitor data, credentials or private content.
 import snapshot from './network-snapshot.mjs';
-export const VERSION = '2026-12-11.1';
+export const VERSION = '2026-12-11.2';
 export const SOURCE = 'https://fujigaoka-analytics-worker.hiroyukio0122.workers.dev/api/site-directory';
 export const PATH = '/network-sites/';
 export const CSS_PATH = '/_network-directory.css';
@@ -78,6 +78,25 @@ export function directoryResponse(request, directory = snapshot) {
   }
   return null;
 }
+// The complete directory replaces legacy related-site lists; local navigation and legal text stay.
+export const LEGACY_DIRECTORY_SELECTORS = ["nav.fgo-managed-footer__section", ".fgo-managed-footer__common", ".fgo-services__services", ".fgo-services__tools", ".service-footer__services", ".service-footer__tools", "footer nav.lifework", "footer .album-promos", "footer .sister-links", "footer p.sister", "footer .footer-network", "footer nav[aria-label=\"フッター：関連サイト\"]", "footer nav[aria-label=\"関連サイト\"]", "footer .property-guide", "footer .f-row:nth-child(4)", "footer nav[aria-label=\"会社・関連サイト\"]"];
+function legacyFooterRewriter(rewriter, directory) {
+  const roots = new Set(directory.groups.flatMap(g=>g.sites).map(s=>new URL(s.url).hostname));
+  for (const selector of LEGACY_DIRECTORY_SELECTORS) rewriter.on(selector,{element(el){el.remove();}});
+  rewriter.on('.fgo-managed-footer__kicker',{element(el){el.setInnerContent('運営情報');}});
+  rewriter.on('.fgo-managed-footer__grid',{element(el){el.setAttribute('style',(el.getAttribute('style')||'')+';display:block');}});
+  rewriter.on('.fgo-managed-footer__note',{element(el){el.setInnerContent('Copyright 大石ひろゆき / 富士ヶ丘サービス');}});
+  rewriter.on('footer a[href], .footer-wrap a[href], .fgo-managed-footer a[href]',{element(el){
+    if (el.getAttribute('data-network-site')) return;
+    try {
+      const u = new URL(el.getAttribute('href'));
+      // Keep profile/source/detail links and all internal menus. Only duplicated site-root links become plain attribution text.
+      if (roots.has(u.hostname) && u.pathname === '/') el.removeAndKeepContent();
+    } catch { /* Relative local links and telephone links are unchanged. */ }
+  }});
+  return rewriter;
+}
+
 export async function withNetwork(context, next) {
   const request = context.request;
   const path = new URL(request.url).pathname;
@@ -90,7 +109,7 @@ export async function withNetwork(context, next) {
   if (request.method!=='GET' || response.status!==200 || !response.headers.get('content-type')?.includes('text/html')) return response;
   if (typeof HTMLRewriter==='undefined') return response;
   let present = false;
-  const result = new HTMLRewriter()
+  const result = legacyFooterRewriter(new HTMLRewriter(), directory)
     .on('#atawi-network-directory',{element(){present=true;}})
     .on('head',{element(el){el.append(`<link rel="stylesheet" href="${CSS_PATH}">`,{html:true});}})
     .on('footer a[href]',{element(el){
