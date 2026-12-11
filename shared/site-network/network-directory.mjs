@@ -1,5 +1,5 @@
 // Public site navigation only. Never reads visitor data, credentials or private content.
-import snapshot from './network-directory.json' with {type:'json'};
+import snapshot from './network-snapshot.mjs';
 export const VERSION = '2026-12-11.1';
 export const SOURCE = 'https://fujigaoka-analytics-worker.hiroyukio0122.workers.dev/api/site-directory';
 export const PATH = '/network-sites/';
