@@ -20,8 +20,7 @@ jobs:
         env:
           SITE_HOST: 'iwata.enshu-lifehack.com'
           ASSET_ROOT: '.'
-          SITE_KEY: '9aacdc8ce3b94cb9ba20a4b29fe99f59'
-          INITIAL_PATHS: '["/blog/20261023-shishigahana-autumn/"]'
+          SITE_KEY: '6552eae35ed45186fab1ad06895a0d22'
         shell: python
         run: |
           import json
@@ -30,6 +29,7 @@ jobs:
           import urllib.error
           import urllib.request
           import xml.etree.ElementTree as ET
+          from datetime import datetime, timedelta, timezone
           from pathlib import Path
           from urllib.parse import urlsplit
           
@@ -45,8 +45,12 @@ jobs:
           if before and before.strip('0'):
               changed = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', before, 'HEAD']).decode().split('\0')
               changed = set(filter(None, changed))
-              for loc in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc'):
-                  url = (loc.text or '').strip()
+              # When the notifier itself is repaired, include today's published updates.
+              refresh = '.github/workflows/indexnow-updates.yml' in changed
+              today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+              ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+              for entry in sitemap.findall(ns + 'url'):
+                  url = (entry.findtext(ns + 'loc') or '').strip()
                   parts = urlsplit(url)
                   if parts.scheme != 'https' or parts.netloc != host or parts.query or parts.fragment:
                       continue
@@ -54,11 +58,8 @@ jobs:
                   choices = [root / path / 'index.html']
                   if path and not path.endswith('/'):
                       choices.extend([root / path, root / (path + '.html')])
-                  if any(p.as_posix() in changed for p in choices):
+                  if any(p.as_posix() in changed for p in choices) or (refresh and entry.findtext(ns + 'lastmod') == today):
                       urls.add(url)
-              installed = subprocess.check_output(['git', 'diff', '--diff-filter=A', '--name-only', before, 'HEAD', '--', '.github/workflows/indexnow-updates.yml']).strip()
-              if installed or (before == '4eb794911c79fcda8fd2067cd2575becb7dc1b1c' and '.github/workflows/indexnow-updates.yml' in changed):
-                  urls.update(origin + p for p in json.loads(os.environ['INITIAL_PATHS']))
           if not urls:
               print('No updated sitemap pages in this push.')
               raise SystemExit(0)

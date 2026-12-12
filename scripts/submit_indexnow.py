@@ -31,7 +31,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://iwata.enshu-lifehack.com"
-INDEXNOW_KEY = "9aacdc8ce3b94cb9ba20a4b29fe99f59"
+INDEXNOW_KEY = "6552eae35ed45186fab1ad06895a0d22"
 
 ENDPOINTS = [
     "https://api.indexnow.org/indexnow",
@@ -73,7 +73,7 @@ def post_bulk(endpoint, url_list):
 
 
 def get_one(endpoint, url):
-    q = urllib.parse.urlencode({"url": url, "key": INDEXNOW_KEY})
+    q = urllib.parse.urlencode({"url": url, "key": INDEXNOW_KEY, "keyLocation": KEY_LOCATION})
     return _send(urllib.request.Request(f"{endpoint}?{q}", headers={"User-Agent": UA}))
 
 
