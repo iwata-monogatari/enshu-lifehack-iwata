@@ -123,7 +123,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/work-life/city-tax-payment/</loc>
 
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
 
   </url>
   <url>
@@ -137,7 +137,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/work-life/resident-tax/</loc>
 
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-13</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261213-iwata-shiminzei/</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261213-iwata-shiminzei/cover.svg</image:loc><image:title>磐田市の市民税｜令和8年度は9万4,221人が納税義務者、均等割5,400円・所得割10％で一人当たり115,335円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261212-iwata-keijidoshazei/</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261212-iwata-keijidoshazei/cover.svg</image:loc><image:title>磐田市の軽自動車税｜令和8年度は環境性能割が廃止され「軽自動車税」に名称変更、軽四輪自家用は年10,800円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261211-iwata-kaigo-hokenryo/</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261211-iwata-kaigo-hokenryo/cover.svg</image:loc><image:title>磐田市の介護保険料｜65歳以上の第9期は基準額が月5,600円、13段階で年1万9,152円から16万1,280円まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261210-iwata-kozui-hinanbasho-hinan-kai/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261210-iwata-kozui-hinanbasho-hinan-kai/cover.svg</image:loc><image:title>磐田市の洪水時の指定緊急避難場所｜36施設の浸水想定深と避難階、1階でよい場所と3階が必要な場所</image:title></image:image></url>
