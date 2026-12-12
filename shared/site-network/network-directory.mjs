@@ -1,6 +1,6 @@
 // Public site navigation only. Never reads visitor data, credentials or private content.
 import snapshot from './network-snapshot.mjs';
-export const VERSION = '2026-12-12.1';
+export const VERSION = '2026-12-12.2';
 export const SOURCE = 'https://fujigaoka-analytics-worker.hiroyukio0122.workers.dev/api/site-directory';
 export const PATH = '/network-sites/';
 export const CSS_PATH = '/_network-directory.css';
@@ -41,9 +41,42 @@ export const CSS = `
 @media(max-width:560px){#atawi-network-directory{padding:18px 16px}#atawi-network-directory .an-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:359px){#atawi-network-directory .an-links{grid-template-columns:1fr}}
 @media(max-width:560px){#atawi-network-directory .an-links.an-core{grid-template-columns:1fr}}
+#atawi-network-directory .an-guide{display:block;position:static;text-align:left;margin:0 0 14px;padding:0 0 8px;border-bottom:1px solid #cbd6da;background:none;color:inherit;width:100%}
+#atawi-network-directory .an-guide h1{margin:0 0 12px;padding:0;font-size:1.3em;line-height:1.5;color:inherit;text-align:left;background:none}
+#atawi-network-directory .an-guide a{display:inline-block;padding:5px 0;background:none;color:#174b70;text-decoration:underline;font:inherit;white-space:normal;max-width:100%}
 @media print{#atawi-network-directory{display:none}}
 `;
-export function renderDirectory(directory = snapshot, {expanded = false, home = false} = {}) {
+// Visible local reading paths. Only the home page, selected public guides and index participate.
+const localGuide = {
+  "q": "磐田市のごみ収集日はどこで分かる？",
+  "a": "自治会名から収集日を検索できます。引っ越したばかりの方は、暮らしのカレンダーと証明書の取得方法もあわせて確認できます。",
+  "refs": [
+    [
+      "/kurashi-calendar/",
+      "磐田市の暮らしカレンダー"
+    ],
+    [
+      "/life/start-living/garbage-sorting-calendar/",
+      "自治会別のごみ収集日"
+    ],
+    [
+      "/life/start-living/certificates/",
+      "住民票などの証明書"
+    ]
+  ]
+};
+function guideIndex(path) {
+  return localGuide.refs.findIndex(([href])=>href.replace(/\/$/, "") === path.replace(/\/$/, ""));
+}
+function readingGuide(path, dedicated) {
+  const active = guideIndex(path);
+  if (!dedicated && path !== "/" && active < 0) return "";
+  const tag = dedicated ? "h1" : "h2";
+  const links = localGuide.refs.filter((_, n)=>n!==active).map(([href,label])=>`<a href="${esc(href)}">${esc(label)}</a>`).join("　");
+  const data = dedicated ? '<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"磐田市のごみ収集日はどこで分かる？","itemListElement":[{"@type":"ListItem","position":1,"name":"磐田市の暮らしカレンダー","url":"https://iwata.enshu-lifehack.com/kurashi-calendar/"},{"@type":"ListItem","position":2,"name":"自治会別のごみ収集日","url":"https://iwata.enshu-lifehack.com/life/start-living/garbage-sorting-calendar/"},{"@type":"ListItem","position":3,"name":"住民票などの証明書","url":"https://iwata.enshu-lifehack.com/life/start-living/certificates/"}]}</script>' : "";
+  return `<nav class="an-guide" aria-label="このサイトの読み方"><${tag}>${esc(localGuide.q)}</${tag}><p>${esc(localGuide.a)}</p><p>${links}</p></nav>${data}`;
+}
+export function renderDirectory(directory = snapshot, {expanded = false, home = false, path = '/'} = {}) {
   validateDirectory(directory);
   const total = directory.groups.reduce((n,g)=>n+g.sites.length,0);
   // Keep the existing directory order. Attribute only the family-home link.
@@ -55,7 +88,7 @@ export function renderDirectory(directory = snapshot, {expanded = false, home = 
   const list = group => `<ul class="an-links${group.key === 'core' ? ' an-core' : ''}">` + group.sites.map(siteLink).join('') + '</ul>';
   const core = directory.groups.filter(g=>g.key==='core').map(list).join('');
   const groups = directory.groups.filter(g=>g.key!=='core').map(g=>`<section aria-label="${esc(g.title)}"><h3>${esc(g.title)}</h3>${list(g)}</section>`).join('');
-  return `<section id="atawi-network-directory" data-network-version="${VERSION}" aria-label="運営サイトの総合案内"><h2>運営サイト・ツール一覧</h2><p class="an-count">全${total}件のサイト・ツールを、同じ一覧から探せます。</p>${core}<details${expanded?' open':''}><summary>全サイト・ツールを見る（${total}件）</summary>${groups}</details><p><a class="an-index" href="${home?'/':PATH}">${home?'このサイトのトップへ戻る':'一覧を専用ページで開く'}</a></p></section>`;
+  return `<section id="atawi-network-directory" data-network-version="${VERSION}" aria-label="運営サイトの総合案内">${readingGuide(path,home)}<h2>運営サイト・ツール一覧</h2><p class="an-count">全${total}件のサイト・ツールを、同じ一覧から探せます。</p>${core}<details${expanded?' open':''}><summary>全サイト・ツールを見る（${total}件）</summary>${groups}</details><p><a class="an-index" href="${home?'/':PATH}">${home?'このサイトのトップへ戻る':'一覧を専用ページで開く'}</a></p></section>`;
 }
 let cached = snapshot, refreshed = 0, pending;
 export function currentDirectory(ctx, {fetcher = fetch, now = Date.now()} = {}) {
@@ -80,7 +113,7 @@ export function directoryResponse(request, directory = snapshot) {
   const url = new URL(request.url);
   if (url.pathname === CSS_PATH) return new Response(CSS,{headers:{'Content-Type':'text/css; charset=utf-8','Cache-Control':'public, max-age=3600','X-Content-Type-Options':'nosniff'}});
   if (url.pathname === PATH || url.pathname === PATH.slice(0,-1)) {
-    const html = `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>運営サイト・ツール一覧</title><meta name="description" content="地域の暮らし、写真館、学校、住まいの相談、学びをつなぐ全サイト・ツールの一覧です。"><link rel="canonical" href="${esc(url.origin+PATH)}"><link rel="stylesheet" href="${CSS_PATH}"><style>body{margin:0;background:#f3f6f8}</style></head><body><main>${renderDirectory(directory,{expanded:true,home:true})}</main></body></html>`;
+    const html = `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(localGuide.q)}｜磐田ライフハック｜運営サイト一覧</title><meta name="description" content="${esc(localGuide.a)} 運営サイト一覧も掲載しています。"><link rel="canonical" href="${esc(url.origin+PATH)}"><link rel="stylesheet" href="${CSS_PATH}"><style>body{margin:0;background:#f3f6f8}</style></head><body><main>${renderDirectory(directory,{expanded:true,home:true})}</main></body></html>`;
     return new Response(request.method==='HEAD'?null:html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=300','X-Content-Type-Options':'nosniff'}});
   }
   return null;
@@ -124,7 +157,7 @@ export async function withNetwork(context, next) {
       if (/^https:\/\/music\.atawi\.link\//.test(href)) el.setAttribute('href',href.replace('music.atawi.link','atawimusic.link'));
       if (/^https:\/\/banban\.atawi\.link\//.test(href)) el.setAttribute('href',href.replace('banban.atawi.link','bannan.atawi.link'));
     }})
-    .on('body',{element(el){el.onEndTag(tag=>{if(!present)tag.before(renderDirectory(directory),{html:true});});}})
+    .on('body',{element(el){el.onEndTag(tag=>{if(!present)tag.before(renderDirectory(directory,{path}),{html:true});});}})
     .transform(response);
   const headers = new Headers(result.headers);
   headers.delete('Content-Length');headers.delete('ETag');
