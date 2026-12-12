@@ -37,6 +37,7 @@ export function setupDistricts(doc) {
   const areas = doc.getElementById('kc-areas');
   const message = doc.getElementById('kc-status');
   const storage = doc.getElementById('kc-storage');
+  const choices = doc.getElementById('kc-choices');
   const unavailable = () => { storage.textContent = 'このブラウザでは選択を保存できません。収集表はそのまま開けます。'; };
   function remember() {
     try {
@@ -49,18 +50,41 @@ export function setupDistricts(doc) {
     const specific = current !== all;
     areas.textContent = specific ? '対象自治会　' + current.dataset.areas : '';
     areas.hidden = !specific;
+    for (const button of choices.children) button.setAttribute('aria-pressed', String(button.value === current.value));
     open.href = current.value;
     open.textContent = specific ? current.textContent + 'の収集表を開く（市公式PDF）' : '全地区の公式一覧を開く';
   }
   function filter() {
     const matches = matchDistricts(options, input.value);
+    choices.replaceChildren();
+    choices.hidden = matches.length < 2 || matches.length > 4;
+    // e.g. 金洗 and 岡 are split by Route 150. Show the city's boundary text before choosing.
+    if (!choices.hidden) {
+      for (const row of matches) {
+        const button = doc.createElement('button');
+        button.type = 'button';
+        button.value = row.value;
+        const title = doc.createElement('b');
+        title.textContent = row.textContent;
+        const names = row.dataset.areas.match(/(?:[^、（）]|（[^）]*）)+/g) || [];
+        const relevant = names.filter(name => normalize(name).includes(normalize(input.value).replace(/^静岡県磐田市|^磐田市/, '')));
+        button.append(title, relevant.join('、') || row.dataset.areas);
+        button.addEventListener('click', () => {
+          select.value = row.value;
+          display();
+          remember();
+          open.focus();
+        });
+        choices.append(button);
+      }
+    }
     select.replaceChildren(all, ...matches);
     select.selectedIndex = matches.length === 1 ? 1 : 0;
     select.disabled = !matches.length;
     message.textContent = !input.value.trim() ? '番号が分かる方は下の一覧から選べます。' :
       matches.length === 0 ? '該当なし。自治会名の一部を入力するか、全地区の公式一覧をご覧ください。' :
       matches.length === 1 ? '1件見つかりました。対象自治会をご確認ください。' :
-      matches.length + '件あります。下の一覧から番号を選び、対象自治会をご確認ください。';
+      matches.length + '件あります。該当する地区を選び、対象自治会をご確認ください。';
     display();
   }
   filter();

@@ -31,6 +31,7 @@ body.home .search-results:not(:empty){padding:16px;background:#fff;border:1px so
 body.home .search-results h2{font-size:1.05rem}
 body.home .search-results h3{margin:6px 0 0}
 body.home .search-results .search-hit{height:100%;background:#f3f8fa;border-color:var(--edge);align-items:center;min-height:48px}
+body.home .search-results .consultation-hit{background:#e4f3f1;border-color:#b6dcd7}
 body.home .search-hit strong{font-size:15px}
 body.home .search-results .search-hit:hover{background:#e2f2fa}
 body.home .search-tools{display:flex;gap:10px;align-items:center;justify-content:space-between}
@@ -121,5 +122,11 @@ body.home .iwata-back{margin:10px auto}
   body.home .top-task{font-size:13px;gap:5px;padding-inline:6px}
   body.home .search-row button svg{display:none}
   body.home .search-chip{font-size:12px}
+  html.font-large body.home .search-chips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.font-large body.home header.site .wrap{display:grid;grid-template-columns:1fr auto}
+  html.font-large body.home .site-nav{grid-column:1;grid-row:2;margin-left:0}
+  html.font-large body.home header .logo{grid-column:1/-1}
+  html.font-large body.home header .font-size-toggle{grid-column:2;grid-row:2}
+  html.font-large body.home .iwata-scene figcaption{font-size:10px;padding-inline:5px}
 }
 @media(prefers-reduced-motion:reduce){body.home *{transition:none!important;scroll-behavior:auto!important}}

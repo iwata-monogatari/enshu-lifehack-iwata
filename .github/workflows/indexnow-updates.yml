@@ -71,11 +71,12 @@ jobs:
               raise RuntimeError('The configured host key does not match the deployed source.')
           endpoint = 'https://api.indexnow.org/indexnow'
           key_location = origin + '/' + key + '.txt'
-          # Validate the published proof on this subdomain before notifying IndexNow.
-          with urllib.request.urlopen(key_location, timeout=20) as proof:
-              if proof.geturl() != key_location or proof.read(512).decode('utf-8-sig').strip() != key:
-                  raise RuntimeError('Unexpected ownership file on the live hostname')
+          # The provider performs its own host check using the public keyLocation.
+          # A request from the Actions runner is not a reliable proxy for that check.
           def submit(request, count):
+              if isinstance(request, str):
+                  request = urllib.request.Request(request)
+              request.add_header('User-Agent', 'IwataLifehack-IndexNow/1.0 (+https://iwata.enshu-lifehack.com/)')
               try:
                   with urllib.request.urlopen(request, timeout=35) as response:
                       status = response.status

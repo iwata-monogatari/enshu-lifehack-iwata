@@ -73,7 +73,7 @@ function renderHitList(label, matched) {
   return `<h3>${label}</h3><ul>${matched
     .map(
       (page) =>
-        `<li><a class="search-hit" href="${escapeHtml(page.href)}"><span class="result-ic" aria-hidden="true">${escapeHtml(page.icon)}</span><span><strong>${escapeHtml(page.title)}</strong><span>${escapeHtml(page.category)}</span></span><span aria-hidden="true">›</span></a></li>`
+        `<li><a class="search-hit" href="${escapeHtml(page.href)}"><span class="result-ic" aria-hidden="true">${escapeHtml(page.icon)}</span><span><strong>${escapeHtml(page.title.startsWith(page.icon) ? page.title.slice(page.icon.length).trim() : page.title)}</strong>${page.title.endsWith(page.category) ? '' : '<span>' + escapeHtml(page.category) + '</span>'}</span><span aria-hidden="true">›</span></a></li>`
     )
     .join('')}</ul>`;
 }
@@ -120,7 +120,11 @@ async function search(explicit) {
   let html = `<div class="search-tools"><h2>「${safeQuery}」の候補</h2><button type="button" data-clear>検索を解除</button></div>`;
   if (missing.length) html += `<p>${missing.join('・')}を読み込めませんでした。「探す」で再試行できます。</p>`;
   if (count) {
-    html += renderHitList('手続き・相談ガイド', matched.guides) + renderHitList('ブログ記事', matched.articles) + more;
+    html += renderHitList('手続き・相談ガイド', matched.guides);
+    if (/空[き]?家|実家|相続した家|家を売|不動産売却/.test(query)) {
+      html += '<a class="search-hit consultation-hit" href="#family-home-consultation" data-track-click="iwata_search_consultation"><span aria-hidden="true">🏡</span><span><strong>実家・空き家の相談先を選ぶ</strong><span>運営会社の富士ヶ丘サービスによる個別相談</span></span><span aria-hidden="true">›</span></a>';
+    }
+    html += renderHitList('ブログ記事', matched.articles) + more;
   } else {
     if (!missing.length) html += '<p>一致する項目がありません。短い言葉でもう一度お試しください。</p>';
     html += '<a class="search-hit" href="#category-links">13の分野から探す</a><a class="search-hit" href="https://www.city.iwata.shizuoka.jp/">磐田市公式サイトで探す</a>';

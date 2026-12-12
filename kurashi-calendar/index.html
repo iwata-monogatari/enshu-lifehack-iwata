@@ -27,6 +27,9 @@
 .kc .kc-tag{font-size:.75rem;border:1px solid var(--kc-acc);color:var(--kc-acc);border-radius:99px;padding:0 8px}
 .kc .kc-left{grid-column:1/-1;font-size:.85rem;font-weight:700}
 .kc li.kc-past{color:#526165;background:#f4f6f6}.kc li.kc-next .kc-left{color:#a12c20}
+#kc-choices button{cursor:pointer;background:white;border:1px solid #83b7ae;color:#144e40;padding:9px 12px;border-radius:9px;font:inherit;text-align:left;line-height:1.5;min-height:44px;width:100%;margin:0 0 9px}
+#kc-choices button b{display:block}
+#kc-choices button:hover,#kc-choices button[aria-pressed="true"]{background:#dcf3ed;border-color:#186653}
 #kc-gomi .kc-btn{background:#146753;color:white;padding:10px 12px;margin:10px 0 0;text-align:center;line-height:1.5}
 #kc-gomi .kc-btn:hover{background:#0e513f}
 #kc-gomi [hidden],.kc [hidden]{display:none!important}
@@ -64,6 +67,7 @@
 <label for="kc-name">自治会名・地域名で探す</label>
 <input id="kc-name" type="search" autocomplete="off" placeholder="例　今之浦、掛塚、豊岡" aria-describedby="kc-status" maxlength="48">
 <p id="kc-status" role="status"></p>
+<div id="kc-choices" hidden></div>
 <label for="kc-district">地区・カレンダー番号を選ぶ</label>
 <select id="kc-district" aria-describedby="kc-areas">
 <option value="https://www.city.iwata.shizuoka.jp/kurashi_tetsuzuki/gomi_recycle/1014449/1010512.html">全地区の公式一覧</option>
@@ -95,7 +99,7 @@
 </select>
 <p id="kc-areas"></p>
 <a id="kc-open" class="kc-btn" href="https://www.city.iwata.shizuoka.jp/kurashi_tetsuzuki/gomi_recycle/1014449/1010512.html" target="_blank" rel="noopener">全地区の公式一覧を開く</a>
-<p id="kc-storage" class="kc-note">選んだ番号はこのブラウザに保存されます。検索した自治会名は保存しません。</p>
+<p id="kc-storage" class="kc-note">番号を選ぶか収集表を開くと、このブラウザに地区の選択を保存します。入力した自治会名は保存しません。</p>
 <button type="button" id="kc-reset">選択と保存を解除</button>
 </div>
 <noscript><p><a href="/life/start-living/garbage-sorting-calendar/#district-calendars">全25種類の自治会名とPDFを一覧で確認</a></p></noscript>
@@ -112,7 +116,7 @@
 <ul class="kc-links"><li><a href="tel:0538325267" data-track-click="tel_tap">急患センターに電話する　0538-32-5267</a></li>
 <li><a href="https://www.city.iwata.shizuoka.jp/bousai_anzen/kyuukyuu/1001214.html">磐田市公式の受付時間・診療科と医療情報ネットを確認する</a></li>
 <li><a href="https://www.pref.shizuoka.jp/bosaikinkyu/shobo/1064942.html" target="_blank" rel="noopener">静岡県 救急安心電話相談 #7119</a></li><li><a href="https://www.pref.shizuoka.jp/kodomokyoiku/kodomokosodate/kodomokyukyu/1024067.html" target="_blank" rel="noopener">静岡県 子ども医療電話相談 #8000</a></li></ul>
-<p class="kc-note">迷ったら <b>#7119</b>（大人の救急相談）、子どもは <b>#8000</b>。命に関わるときは迷わず <b>119</b>。</p>
+<p class="kc-note">受診を迷ったら救急安心電話相談 <b>#7119</b>、子どもの救急相談は <b>#8000</b>。命に関わるときは迷わず <b>119</b>。</p>
 </section>
 
 <section class="kc-box" id="kc-dl">
@@ -140,7 +144,7 @@
 <h2>あわせて見る</h2>
 <ul class="kc-links"><li><a href="/life/start-living/garbage-sorting-calendar/">ごみの分別・収集日カレンダー</a></li><li><a href="/life/start-living/bulky-garbage-dropoff/">粗大ごみ・ごみの持ち込み</a></li><li><a href="/life/health-medical/night-holiday-medical/">夜間・休日の医療</a></li></ul>
 <p class="kc-note">2026年12月12日に市の収集表、急患センターの案内と主な手続きの期限を確認しました。最新情報は各公式ページでご確認ください。</p>
-<script type="module" src="/assets/iwata-calendar.mjs?v=20261212"></script>
+<script type="module" src="/assets/iwata-calendar.mjs?v=20261212b"></script>
 </div></main><!-- PART:footer:START --><style>.enshu-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px}.enshu-footer h3,.enshu-footer .footer-brand h2{border:0;padding:0;margin:0 0 8px;color:#fff;font-size:16px}.enshu-footer p{margin:0 0 8px}.enshu-footer ul{list-style:none;margin:0;padding:0}.enshu-footer li{margin:4px 0}.enshu-footer a,.enshu-footer li{display:flex;align-items:center;gap:.2rem}.enshu-footer a{min-height:44px;padding:6px 4px;margin:-6px -4px}.enshu-footer .footer-munis a{min-height:44px;padding:8px 10px;margin:-8px -10px}.footer-emoji{display:inline-flex;align-items:center;justify-content:center;line-height:1;flex:0 0 auto;font-size:1rem;margin-right:.35rem}.footer-favicon{display:inline-block;width:13px;height:13px;vertical-align:middle;margin-left:4px;border-radius:2px}.enshu-footer .footer-bottom{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.25);margin-top:6px;padding-top:14px;text-align:center}.enshu-footer .footer-bottom>p>a{display:inline-flex;justify-content:center}.enshu-footer .footer-munis{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:8px}.enshu-footer .footer-munis a{white-space:nowrap}.enshu-footer .footer-subheading{margin-top:14px}.enshu-footer .footer-network{padding-left:14px}@media(max-width:720px){.enshu-footer .wrap{grid-template-columns:1fr}.enshu-footer .footer-network{padding-left:0}}</style>
 <!-- managed-footer:start -->
 <footer class="fgo-managed-footer" data-managed-footer="true" data-generated-at="2026-08-24">
