@@ -1,6 +1,6 @@
 // Public site navigation only. Never reads visitor data, credentials or private content.
 import snapshot from './network-snapshot.mjs';
-export const VERSION = '2026-12-11.2';
+export const VERSION = '2026-12-12.1';
 export const SOURCE = 'https://fujigaoka-analytics-worker.hiroyukio0122.workers.dev/api/site-directory';
 export const PATH = '/network-sites/';
 export const CSS_PATH = '/_network-directory.css';
@@ -40,12 +40,19 @@ export const CSS = `
 @media(max-width:800px){#atawi-network-directory .an-links{grid-template-columns:repeat(3,minmax(0,1fr))}#atawi-network-directory .an-core{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#atawi-network-directory{padding:18px 16px}#atawi-network-directory .an-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:359px){#atawi-network-directory .an-links{grid-template-columns:1fr}}
+@media(max-width:560px){#atawi-network-directory .an-links.an-core{grid-template-columns:1fr}}
 @media print{#atawi-network-directory{display:none}}
 `;
 export function renderDirectory(directory = snapshot, {expanded = false, home = false} = {}) {
   validateDirectory(directory);
   const total = directory.groups.reduce((n,g)=>n+g.sites.length,0);
-  const list = group => `<ul class="an-links${group.key === 'core' ? ' an-core' : ''}">` + group.sites.map(site=>`<li><a href="${esc(site.url)}" data-network-site="${esc(site.id)}">${esc(site.name)}</a></li>`).join('') + '</ul>';
+  // Keep the existing directory order. Attribute only the family-home link.
+  function siteLink(site) {
+    if (site.id !== 'atawi-fudosan') return `<li><a href="${esc(site.url)}" data-network-site="${esc(site.id)}">${esc(site.name)}</a></li>`;
+    const href = 'https://fudosan.atawi.link/?utm_source=iwata-lifehack&utm_medium=referral&utm_campaign=jikka_karte&utm_content=' + (home ? 'directory' : 'footer');
+    return `<li><a href="${esc(href)}" data-network-site="atawi-fudosan" data-track-click="fudosan_transition"><span>磐田の実家を売るか、残すか<br>無料の実家カルテを見る <small>（${esc(site.name)}）</small></span></a></li>`;
+  }
+  const list = group => `<ul class="an-links${group.key === 'core' ? ' an-core' : ''}">` + group.sites.map(siteLink).join('') + '</ul>';
   const core = directory.groups.filter(g=>g.key==='core').map(list).join('');
   const groups = directory.groups.filter(g=>g.key!=='core').map(g=>`<section aria-label="${esc(g.title)}"><h3>${esc(g.title)}</h3>${list(g)}</section>`).join('');
   return `<section id="atawi-network-directory" data-network-version="${VERSION}" aria-label="運営サイトの総合案内"><h2>運営サイト・ツール一覧</h2><p class="an-count">全${total}件のサイト・ツールを、同じ一覧から探せます。</p>${core}<details${expanded?' open':''}><summary>全サイト・ツールを見る（${total}件）</summary>${groups}</details><p><a class="an-index" href="${home?'/':PATH}">${home?'このサイトのトップへ戻る':'一覧を専用ページで開く'}</a></p></section>`;
