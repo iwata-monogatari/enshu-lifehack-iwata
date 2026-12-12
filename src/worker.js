@@ -44,12 +44,46 @@ async function handleSearchLog(request, env) {
   return new Response(null, { status: 204, headers: corsHeaders() });
 }
 
+// End dates are inclusive in Japan. Only dated guides need the extra HTML pass.
+const datedPages = new Set([
+  '/', '/kurashi-calendar/', '/life/start-living/garbage-sorting-calendar/',
+  '/life/play-out/jubilo-niigata-20261213/',
+  '/life/work-life/start-business/iwata-food-symphony-2026/',
+]);
+
+export function japanDate(now = Date.now()) {
+  return new Date(now + 9 * 3600000).toISOString().slice(0, 10);
+}
+
+export function applyDates(response, today = japanDate()) {
+  const rewritten = new HTMLRewriter()
+    .on('[data-iwata-until]', { element(el) {
+      if (el.getAttribute('data-iwata-until') < today) el.remove();
+    }})
+    .on('[data-iwata-after]', { element(el) {
+      if (el.getAttribute('data-iwata-after') < today) el.removeAttribute('hidden');
+      else el.remove();
+    }})
+    .transform(response);
+  const headers = new Headers(rewritten.headers);
+  for (const key of ['etag','last-modified','content-length']) headers.delete(key);
+  headers.set('cache-control', 'no-cache');
+  return new Response(rewritten.body, { status: rewritten.status, headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/search-log") {
       return handleSearchLog(request, env);
     }
-    return env.ASSETS.fetch(request);
+    if (request.method !== 'GET' || !datedPages.has(url.pathname)) return env.ASSETS.fetch(request);
+    // The static file can be unchanged even when today's notices have changed.
+    const headers = new Headers(request.headers);
+    headers.delete('if-none-match');
+    headers.delete('if-modified-since');
+    const response = await env.ASSETS.fetch(new Request(request, { headers }));
+    if (response.status !== 200 || !response.headers.get('content-type')?.includes('text/html')) return response;
+    return applyDates(response);
   },
 };

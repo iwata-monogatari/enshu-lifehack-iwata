@@ -1,0 +1,125 @@
+/* 磐田版トップ専用。下層ページの共通スタイルは維持する。 */
+body.hub.home{--blue:#006da1;--deep:#103c52;--edge:#d5e3e7;--paper:#fff;--bg:#f5f8f9;color:#233d48}
+body.home .wrap{max-width:1080px}
+body.home header.site{background:#006d9f}
+body.home header.site .wrap{padding-block:10px;overflow:visible;flex-wrap:wrap}
+body.home .notice{color:#405763;background:white;border-bottom:1px solid var(--edge)}
+body.home .notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap;padding-block:4px;font-size:13px}
+body.home .notice a{display:inline-flex;align-items:center;gap:3px;min-height:36px;font-weight:700}
+body.home main{padding:22px 0 36px;overflow-wrap:anywhere}
+body.home main :is(h2,h3){color:var(--deep)}
+body.home main h2{line-height:1.45;font-size:clamp(1.15rem,2.05vw,1.42rem);border-color:var(--blue)}
+body.home main :is([id],details){scroll-margin-block:16px}
+body.home :is(a,button,input,summary):focus-visible{outline:3px solid #c45408;outline-offset:3px}
+body.home header :focus-visible{outline-color:#ffdf79}
+body.home .iwata-intro{display:grid;grid-template-columns:1.13fr 1fr;align-items:stretch;overflow:hidden;background:var(--paper);border-radius:18px;border:1px solid var(--edge)}
+.iwata-find{min-width:0;padding:clamp(22px,3vw,38px);align-self:center}
+body.home #home-title{font-size:clamp(1.9rem,3.4vw,2.65rem);color:var(--deep);margin:0 0 16px;line-height:1.25;letter-spacing:.03em}
+body.home .site-search{margin:0;padding:0;border:0}
+body.home .site-search label{color:#455c6a;font-size:15px;margin:0;grid-column:1/-1;font-weight:600}
+body.home .site-search .search-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 0}
+body.home .search-row input{font:inherit;font-size:16px;width:100%;min-width:0;height:52px;border:2px solid var(--blue);border-right:0;border-radius:10px 0 0 10px;padding:8px 13px}
+body.home .search-row button{font:inherit;font-weight:700;display:flex;gap:6px;align-items:center;justify-content:center;background:var(--blue);cursor:pointer;min-width:76px;border-radius:0 10px 10px 0}
+body.home .search-row button:hover{background:#004e75}
+body.home .search-chips{gap:6px;margin-top:9px}
+body.home .search-chip{background:#edf6fa;border:1px solid transparent;color:#075577;min-height:44px;padding:4px 13px;font-size:14px}
+body.home .search-chip:hover{border-color:#72a7bf;background:#e1f2f8}
+.iwata-scene{margin:0;min-width:0;position:relative;min-height:230px;isolation:isolate}
+.iwata-scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.iwata-scene figcaption{position:absolute;bottom:0;left:0;width:100%;color:white;text-shadow:0 1px 2px #132f37;padding:38px 14px 10px;background:linear-gradient(transparent,#071e2edb);font-size:12px;text-align:right}
+body.home .search-results:not(:empty){padding:16px;background:#fff;border:1px solid var(--edge);border-radius:14px}
+body.home .search-results h2{font-size:1.05rem}
+body.home .search-results h3{margin:6px 0 0}
+body.home .search-results .search-hit{height:100%;background:#f3f8fa;border-color:var(--edge);align-items:center;min-height:48px}
+body.home .search-hit strong{font-size:15px}
+body.home .search-results .search-hit:hover{background:#e2f2fa}
+body.home .search-tools{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.search-tools button{background:#fff;border:1px solid #86b0c3;min-height:44px;border-radius:8px;cursor:pointer;color:var(--deep);padding:5px 12px;white-space:nowrap;font-weight:bold}
+body.home .iwata-calendar{display:flex;align-items:center;gap:14px;background:#e4f3f1;border:1px solid #b6dcd7;border-radius:12px;padding:12px 18px;color:#164e4a;margin-top:14px}
+.iwata-calendar>span:first-child{font-size:1.55rem}
+.iwata-calendar>span:nth-child(2){display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 20px;line-height:1.55}
+.iwata-calendar b{font-size:18px}
+.iwata-calendar small{font-size:14px}
+.iwata-calendar>span:last-child{margin-left:auto;font-size:1.25rem}
+body.home .iwata-calendar:hover{background:#d1ede9}
+.iwata-section-head{display:flex;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap;margin-top:18px}
+body.home .iwata-section-head h2{margin:0}
+body.home .iwata-section-head a,.iwata-more a,body.home .iwata-back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700}
+body.home .top-tasks-section .top-tasks{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:8px}
+body.home .top-task{background:white;border-color:var(--edge);color:var(--deep);font-size:15px;gap:9px;line-height:1.45;min-height:90px}
+body.home .top-task .emoji{font-size:24px}
+body.home .top-task:hover,body.home .iwata-actions a:hover{background:#e9f6fb;border-color:#72a7bf}
+.iwata-more{display:flex;gap:0 26px;flex-wrap:wrap;margin:6px 0 16px}
+body.home.hub .pillar-nav{margin:12px 0 26px;gap:10px}
+body.home.hub .pillar-card{color:var(--deep);border-color:var(--edge);align-items:center}
+body.home.hub .pillar-icon{line-height:1.4}
+body.home .iwata-news{margin:18px 0 24px}
+body.home .iwata-dates{list-style:none;padding:0;margin:0 0 12px;border-top:1px solid var(--edge)}
+.iwata-dates li{display:grid;grid-template-columns:8em 1fr;align-items:baseline;padding:10px 0;gap:2px 10px;border-bottom:1px solid var(--edge)}
+.iwata-dates li>:first-child{color:#465e6a;font-size:14px;font-weight:700}
+.iwata-dates a{font-weight:600}
+body.home .winter-topic>summary,body.home .iwata-history>summary,body.home .iwata-history details>summary{min-height:48px;padding:12px 15px;cursor:pointer;font-weight:700;color:var(--deep)}
+body.home .winter-topic>p,body.home .winter-topic>a{display:block;margin:12px 16px}
+body.home .winter-topic>a{min-height:44px}
+body.home [data-weekend-list]{padding:0 16px;list-style:none}
+body.home [data-weekend-list] ul{padding-inline-start:1.25em}
+body.home [data-weekend-list] ul li{margin:10px 0}
+body.home .category-accordion{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px;align-items:start}
+body.home details.category summary{min-height:80px}
+body.home .subitems{grid-template-columns:1fr}
+body.home .iwata-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+body.home .iwata-actions a{display:flex;align-items:center;gap:6px;border-radius:12px;border:1px solid var(--edge);background:white;padding:12px;font-size:15px;min-height:54px;font-weight:700}
+body.home .site-update,body.home .iwata-history{background:#fff;border:1px solid var(--edge);border-radius:10px;margin:10px 0}
+body.home .site-update{padding:16px}
+body.home .iwata-history :is(details,p){margin:8px 12px}
+body.home .iwata-history .site-update{border:0}
+body.home .iwata-history details>summary{padding-inline:0}
+body.home .iwata-back{margin:10px auto}
+@media(min-width:800px){body.home .search-results ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){
+  body.home.hub .pillar-nav,body.home .iwata-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.home .search-chip{padding-inline:8px;font-size:13px}
+}
+@media(max-width:760px){
+  body.home main{padding-top:12px}
+  body.home .iwata-intro,body.home .category-accordion{grid-template-columns:minmax(0,1fr)}
+  body.home #home-title{font-size:clamp(1.5rem,6.7vw,2rem);margin-bottom:8px}
+  body.home .iwata-find{padding:16px}
+  .iwata-scene{min-height:clamp(106px,30vw,165px)}
+  .iwata-scene figcaption{font-size:11px;padding:22px 10px 6px}
+  body.home .iwata-calendar{gap:9px;padding:10px 12px;margin-top:10px}
+  .iwata-calendar b{font-size:16px}
+  .iwata-calendar small{font-size:13px}
+  body.home .search-row input{height:48px;padding:5px 9px}
+  body.home .search-row button{padding-inline:10px;min-width:64px;font-size:15px}
+  body.home .top-tasks-section .top-tasks{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  body.home .top-task{flex-direction:row;justify-content:flex-start;gap:8px;min-height:54px;padding:8px 10px;text-align:left;font-size:14px}
+  body.home .top-task .emoji{font-size:19px}
+  body.home .iwata-dates li{grid-template-columns:1fr}
+  .iwata-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}
+  body.home.hub .pillar-card{padding:12px 9px;gap:7px;align-items:flex-start}
+  body.home .iwata-section-head{margin-top:12px}
+  body.home .iwata-section-head h2{font-size:17px}
+  body.home .iwata-section-head a{font-size:13px}
+  body.home .iwata-section-head+.top-tasks{margin-top:2px}
+  body.home .notice .wrap{font-size:12px;gap:0 8px}
+  body.home .notice a{min-height:32px}
+  body.home main .home-blog-card img{object-fit:contain;align-self:center;height:auto}
+}
+@media(max-width:500px){
+  body.home header.site .wrap{padding-block:7px}
+  body.home .notice .wrap{display:grid;grid-template-columns:1fr auto;line-height:1.45}
+  body.home .notice a{min-height:44px}
+  body.home .search-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  body.home .search-chip{font-size:13px;padding:2px;line-height:1.3;border-radius:9px}
+  body.home .site-search label{font-size:14px}
+  body.home .search-results:not(:empty){padding:10px}
+}
+@media(max-width:365px){
+  body.home .wrap,body.home .notice .wrap,body.home header.site .wrap{padding-inline:10px}
+  body.home .iwata-find{padding:12px 10px}
+  body.home .top-task{font-size:13px;gap:5px;padding-inline:6px}
+  body.home .search-row button svg{display:none}
+  body.home .search-chip{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){body.home *{transition:none!important;scroll-behavior:auto!important}}

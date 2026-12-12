@@ -70,6 +70,11 @@ jobs:
           if key_path.read_text(encoding='utf-8-sig').strip() != key:
               raise RuntimeError('The configured host key does not match the deployed source.')
           endpoint = 'https://api.indexnow.org/indexnow'
+          key_location = origin + '/' + key + '.txt'
+          # Validate the published proof on this subdomain before notifying IndexNow.
+          with urllib.request.urlopen(key_location, timeout=20) as proof:
+              if proof.geturl() != key_location or proof.read(512).decode('utf-8-sig').strip() != key:
+                  raise RuntimeError('Unexpected ownership file on the live hostname')
           def submit(request, count):
               try:
                   with urllib.request.urlopen(request, timeout=35) as response:
@@ -82,12 +87,12 @@ jobs:
               print('IndexNow HTTP', status, 'URLs:', count, flush=True)
           
           ordered = sorted(urls)
-          if len(ordered) <= 5:
+          if len(ordered) <= 15:
               for url in ordered:
-                  submit(endpoint + '?' + urlencode({'url': url, 'key': key}), 1)
+                  submit(endpoint + '?' + urlencode({'url': url, 'key': key, 'keyLocation': key_location}), 1)
                   print(url, flush=True)
           else:
               for offset in range(0, len(ordered), 10000):
                   batch = ordered[offset:offset + 10000]
-                  body = json.dumps({'host': host, 'key': key, 'urlList': batch}).encode()
+                  body = json.dumps({'host': host, 'key': key, 'keyLocation': key_location, 'urlList': batch}).encode()
                   submit(urllib.request.Request(endpoint, data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), len(batch))
