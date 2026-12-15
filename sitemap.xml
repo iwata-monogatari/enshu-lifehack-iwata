@@ -42,7 +42,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-promotion/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/mental-health-consulting/</loc></url>
@@ -77,7 +77,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/dementia-consultation/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/elderly-transportation/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/find-nursing-home/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/long-term-care-insurance/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/long-term-care-insurance/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/cultural-facilities/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/find-parks/</loc><lastmod>2026-11-25</lastmod></url>
@@ -151,7 +151,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/work-life/national-health-insurance-tax/</loc>
 
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
 
   </url>
   <url>
@@ -390,6 +390,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
   <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kouki-koureisha-hokenryo/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kouki-koureisha-hokenryo/cover.svg</image:loc><image:title>磐田市の後期高齢者医療保険料｜令和8年度は均等割51,100円・所得割9.35％に子ども分1,400円、対象額100万円で年148,500円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kokumin-kenko-hokenzei/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kokumin-kenko-hokenzei/cover.svg</image:loc><image:title>磐田市の国民健康保険税｜令和8年度は資産割を廃止し子ども分を新設、所得割は合計10.92％・第6期は12月25日</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261214-iwata-koteishisanzei/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261214-iwata-koteishisanzei/cover.svg</image:loc><image:title>磐田市の固定資産税・都市計画税｜令和8年度は市税の51.9％、税率1.4％と0.3％で土地5万967人・家屋5万4,356人</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261213-iwata-shiminzei/</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261213-iwata-shiminzei/cover.svg</image:loc><image:title>磐田市の市民税｜令和8年度は9万4,221人が納税義務者、均等割5,400円・所得割10％で一人当たり115,335円</image:title></image:image></url>
