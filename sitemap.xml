@@ -5,9 +5,9 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/education/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/after-school-club/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/educational-consulting/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/education/elementary-middle-school/</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/education/elementary-middle-school/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/school-attendance-support/</loc></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/education/school-meals/</loc></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/education/school-meals/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/school-zones/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/study-facilities/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/emergency/</loc><lastmod>2026-10-16</lastmod></url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/cover.svg</image:loc><image:title>磐田市の学校給食費｜令和8年度は小学校が無償、中学校は1食344円据え置きで年61,920円から、小6から中1で年約6万2千円跳ねる</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/</loc><lastmod>2026-12-17</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/cover.svg</image:loc><image:title>磐田市の保育料｜令和8年度0〜2歳は月0円から60,800円、所得割97,000円の境目で年123,600円跳ねる</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261216-iwata-houkago-jidou-club-ryoukin/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261216-iwata-houkago-jidou-club-ryoukin/cover.svg</image:loc><image:title>磐田市の放課後児童クラブ利用料｜令和8年度は通年で年88,000円、冬休みだけなら12・1月で7,000円、減免で月1,500円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kouki-koureisha-hokenryo/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261215-iwata-kouki-koureisha-hokenryo/cover.svg</image:loc><image:title>磐田市の後期高齢者医療保険料｜令和8年度は均等割51,100円・所得割9.35％に子ども分1,400円、対象額100万円で年148,500円</image:title></image:image></url>
