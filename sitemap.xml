@@ -35,7 +35,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/childbirth/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/infant-health-check/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/marriage/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-school/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-school/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/parenting-support/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/pregnancy/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/</loc></url>
@@ -207,7 +207,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-childcare/</loc>
 
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
 
   </url>
   <url>
@@ -390,6 +390,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
   <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/cover.svg</image:loc><image:title>磐田市の保育園4月入園・二次募集｜申込は令和9年1月29日まで41日、令和9年度保育料は0〜2歳で年0円から729,600円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/cover.svg</image:loc><image:title>磐田市の学校給食費｜令和8年度は小学校0円・中学校1食344円、振替日と令和9年度の確認先</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/</loc><lastmod>2026-12-17</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/cover.svg</image:loc><image:title>磐田市の保育料｜令和8年度0〜2歳は月0円から60,800円、所得割97,000円の境目で年123,600円跳ねる</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261216-iwata-houkago-jidou-club-ryoukin/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261216-iwata-houkago-jidou-club-ryoukin/cover.svg</image:loc><image:title>磐田市の放課後児童クラブ利用料｜令和8年度は通年で年88,000円、冬休みだけなら12・1月で7,000円、減免で月1,500円</image:title></image:image></url>
