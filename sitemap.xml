@@ -95,7 +95,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/start-living/mynumber/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/start-living/public-transit/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/start-living/resident-registration/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/start-living/water-sewer/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/start-living/water-sewer/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/animal-pet-consultation/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/cannot-pay-tax/</loc><lastmod>2026-11-11</lastmod></url>
@@ -200,7 +200,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/start-living/water-start-stop-fees/</loc>
 
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261220-iwata-gesuido-shiyoryo-kaitei/</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261220-iwata-gesuido-shiyoryo-kaitei/cover.svg</image:loc><image:title>磐田市の下水道使用料｜2か月40立方メートルで5,264円・年31,584円、改定案は令和9年4月・答申は8月予定</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/cover.svg</image:loc><image:title>磐田市の保育園4月入園・二次募集｜申込は令和9年1月29日まで41日、令和9年度保育料は0〜2歳で年0円から729,600円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261218-iwata-gakkou-kyushokuhi/cover.svg</image:loc><image:title>磐田市の学校給食費｜令和8年度は小学校0円・中学校1食344円、振替日と令和9年度の確認先</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/</loc><lastmod>2026-12-17</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261217-iwata-hoikuryo/cover.svg</image:loc><image:title>磐田市の保育料｜令和8年度0〜2歳は月0円から60,800円、所得割97,000円の境目で年123,600円跳ねる</image:title></image:image></url>
