@@ -75,7 +75,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/check-parents/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/community-support-center/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/dementia-consultation/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/elderly-transportation/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/elderly-transportation/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/find-nursing-home/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/long-term-care-insurance/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-10-30</lastmod></url>
@@ -340,7 +340,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/living-soon/bus-license-return/</loc>
 
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-22</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/cover.svg</image:loc><image:title>磐田市の高齢者等タクシー助成｜年48枚・1枚600円で最大28,800円、令和8年度分は2027年3月31日で失効</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261221-iwata-kaigo-jutaku-kaishu/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261221-iwata-kaigo-jutaku-kaishu/cover.svg</image:loc><image:title>磐田市の介護保険住宅改修｜限度額20万円で1割負担なら給付18万円、承認前の着工と前金払いは対象外</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261220-iwata-gesuido-shiyoryo-kaitei/</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261220-iwata-gesuido-shiyoryo-kaitei/cover.svg</image:loc><image:title>磐田市の下水道使用料｜2か月40立方メートルで5,264円・年31,584円、改定案は令和9年4月・答申は8月予定</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261219-iwata-hoikuen-nyuen-niji/cover.svg</image:loc><image:title>磐田市の保育園4月入園・二次募集｜申込は令和9年1月29日まで41日、令和9年度保育料は0〜2歳で年0円から729,600円</image:title></image:image></url>
