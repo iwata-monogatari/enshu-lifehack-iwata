@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f2e4"/><stop offset="1" stop-color="#bcd8b8"/></linearGradient></defs>
+<rect width="760" height="760" fill="url(#g)"/>
+<path d="M0 640 Q190 590 380 640 T760 640 V760 H0 Z" fill="#2e7d4f" opacity="0.28"/>
+<path d="M0 680 Q190 635 380 680 T760 680 V760 H0 Z" fill="#2e7d4f" opacity="0.48"/>
+<rect x="96" y="120" width="568" height="430" rx="26" fill="#ffffff"/>
+<rect x="140" y="160" width="220" height="40" rx="20" fill="#2e7d4f"/>
+<text x="250" y="188" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">手続き・制度</text>
+<text x="140" y="258" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">介護保険の住宅改修</text>
+<text x="140" y="306" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">限度額20万円</text>
+<text x="140" y="354" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#e8873a">給付は最大18万円</text>
+<text x="140" y="420" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">1割負担なら自己負担<tspan fill="#e8873a" font-weight="bold">2万円</tspan></text>
+<text x="140" y="462" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">承認前の着工・前金は<tspan fill="#e8873a" font-weight="bold">対象外</tspan></text>
+<text x="140" y="504" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">承認まで<tspan fill="#e8873a" font-weight="bold">約2週間</tspan></text>
+<text x="380" y="716" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="19" fill="#1d5c39">磐田ライフハック iwata.enshu-lifehack.com</text>
+</svg>
