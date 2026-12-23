@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f2f0"/><stop offset="1" stop-color="#b7ddd6"/></linearGradient></defs>
+<rect width="760" height="760" fill="url(#g)"/>
+<path d="M0 640 Q190 590 380 640 T760 640 V760 H0 Z" fill="#177e70" opacity="0.28"/>
+<path d="M0 680 Q190 635 380 680 T760 680 V760 H0 Z" fill="#177e70" opacity="0.48"/>
+<rect x="96" y="120" width="568" height="430" rx="26" fill="#ffffff"/>
+<rect x="140" y="160" width="220" height="40" rx="20" fill="#177e70"/>
+<text x="250" y="188" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">手続き・制度</text>
+<text x="140" y="258" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">児童扶養手当</text>
+<text x="140" y="306" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">月48,050円・年576,600円</text>
+<text x="140" y="354" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#e8873a">申請月で最大48,050円差</text>
+<text x="140" y="420" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">2人目以降は<tspan fill="#e8873a" font-weight="bold">月11,350円</tspan>加算</text>
+<text x="140" y="462" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">支給は申請月の<tspan fill="#e8873a" font-weight="bold">翌月分</tspan>から</text>
+<text x="140" y="504" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">現況届は毎年<tspan fill="#e8873a" font-weight="bold">8月</tspan></text>
+<text x="380" y="716" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="19" fill="#0d574d">磐田ライフハック iwata.enshu-lifehack.com</text>
+</svg>
