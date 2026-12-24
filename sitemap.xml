@@ -108,9 +108,9 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/job-change/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/job-recruitment/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/nhk-pension/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/start-business/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/start-business/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/start-farming/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/subsidies/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/subsidies/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/tax/</loc><lastmod>2026-12-15</lastmod></url>
   <url>
 
@@ -390,6 +390,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
   <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261224-iwata-hanro-kaitaku-hojokin/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261224-iwata-hanro-kaitaku-hojokin/cover.svg</image:loc><image:title>磐田市の販路開拓支援補助金｜上限30万円は税抜90万円で満額、申請は2027年2月28日まで66日</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261223-iwata-jido-fuyo-teate/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261223-iwata-jido-fuyo-teate/cover.svg</image:loc><image:title>磐田市の児童扶養手当｜月48,050円・年576,600円、12月申請と1月申請で最大48,050円の差</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/cover.svg</image:loc><image:title>磐田市の高齢者等タクシー助成｜年48枚・1枚600円で最大28,800円、令和8年度分は2027年3月31日で失効</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261221-iwata-kaigo-jutaku-kaishu/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261221-iwata-kaigo-jutaku-kaishu/cover.svg</image:loc><image:title>磐田市の介護保険住宅改修｜限度額20万円で1割負担なら給付18万円、承認前の着工と前金払いは対象外</image:title></image:image></url>
@@ -535,7 +536,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260908-inheritance-registration-vs-heir-declaration/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260908-inheritance-registration-vs-heir-declaration/cover.jpg</image:loc><image:title>相続登記と相続人申告登記の違い｜磐田市</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260908-iwata-vacant-house-count-1880/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260908-iwata-vacant-house-count-1880/cover.jpg</image:loc><image:title>磐田市の空き家数｜1,880戸と2026年度目標</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260908-vacant-house-30m-deduction/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260908-vacant-house-30m-deduction/cover.jpg</image:loc><image:title>磐田市の空き家3,000万円控除｜確認書は2週間</image:title></image:image></url>
-  <url><loc>https://iwata.enshu-lifehack.com/blog/20260908-property-record-certificate-vs-nayosecho/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260908-property-record-certificate-vs-nayosecho/cover.jpg</image:loc><image:title>所有不動産記録証明書と名寄帳の違い｜磐田市版</image:title></image:image></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20260908-property-record-certificate-vs-nayosecho/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260908-property-record-certificate-vs-nayosecho/cover.jpg</image:loc><image:title>所有不動産記録証明書と名寄帳の違い｜磐田市版</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260907-public-assistance-additional-payment/</loc><lastmod>2026-09-07</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260907-public-assistance-additional-payment/cover.jpg</image:loc><image:title>磐田市の生活保護費追加給付｜申出は2027年7月31日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260907-gentsuki-number-online-application/</loc><lastmod>2026-09-07</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260907-gentsuki-number-online-application/cover.jpg</image:loc><image:title>磐田市の原付ナンバー電子申請｜9月1日開始</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20260906-iwata-municipal-housing-september/</loc><lastmod>2026-11-11</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20260906-iwata-municipal-housing-september/cover.jpg</image:loc><image:title>磐田市営住宅｜9月6日時点は募集期間外</image:title></image:image></url>
@@ -564,5 +565,4 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/jubilo-niigata-20261213/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://iwata.enshu-lifehack.com/kurashi-calendar/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/iwata-sports-platform-20261209/</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://iwata.enshu-lifehack.com/life/play-out/hatsumode-hatsuuri-2027/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
