@@ -78,13 +78,13 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/elderly-transportation/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/find-nursing-home/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/long-term-care-insurance/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/cultural-facilities/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/find-parks/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/kids-playgrounds/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/parking-access/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/rent-public-facilities/</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/sports-facilities/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/sports-facilities/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/swimming-pools/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/visit-library/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/start-living/</loc><lastmod>2026-11-25</lastmod></url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261225-iwata-sports-taikai-hojokin/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261225-iwata-sports-taikai-hojokin/cover.svg</image:loc><image:title>磐田市のスポーツ大会等開催事業費補助金｜宿泊合計100人で対象、上限20万円は税抜40万円で満額・3年度で最大60万円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261224-iwata-hanro-kaitaku-hojokin/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261224-iwata-hanro-kaitaku-hojokin/cover.svg</image:loc><image:title>磐田市の販路開拓支援補助金｜上限30万円は税抜90万円で満額、申請は2027年2月28日まで66日</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261223-iwata-jido-fuyo-teate/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261223-iwata-jido-fuyo-teate/cover.svg</image:loc><image:title>磐田市の児童扶養手当｜月48,050円・年576,600円、12月申請と1月申請で最大48,050円の差</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261222-iwata-koureisha-taxi-josei/cover.svg</image:loc><image:title>磐田市の高齢者等タクシー助成｜年48枚・1枚600円で最大28,800円、令和8年度分は2027年3月31日で失効</image:title></image:image></url>

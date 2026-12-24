@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f2e9"/><stop offset="1" stop-color="#a9d6bc"/></linearGradient></defs>
+<rect width="760" height="760" fill="url(#g)"/>
+<path d="M0 640 Q190 590 380 640 T760 640 V760 H0 Z" fill="#1e7a4c" opacity="0.28"/>
+<path d="M0 680 Q190 635 380 680 T760 680 V760 H0 Z" fill="#1e7a4c" opacity="0.48"/>
+<rect x="96" y="120" width="568" height="430" rx="26" fill="#ffffff"/>
+<rect x="140" y="160" width="260" height="40" rx="20" fill="#1e7a4c"/>
+<text x="270" y="188" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">スポーツ・イベント</text>
+<text x="140" y="258" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">スポーツ大会等開催補助金</text>
+<text x="140" y="306" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#222222">上限20万円・補助率2分の1</text>
+<text x="140" y="354" font-family="Meiryo, sans-serif" font-size="33" font-weight="bold" fill="#e8873a">宿泊合計100人が境目</text>
+<text x="140" y="420" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">税抜<tspan fill="#e8873a" font-weight="bold">40万円</tspan>の経費で満額</text>
+<text x="140" y="462" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">保護者・付添人は<tspan fill="#e8873a" font-weight="bold">数に入らない</tspan></text>
+<text x="140" y="504" font-family="Meiryo, sans-serif" font-size="24" fill="#444444">3年度で最大<tspan fill="#e8873a" font-weight="bold">60万円</tspan></text>
+<text x="380" y="716" text-anchor="middle" font-family="Meiryo, sans-serif" font-size="19" fill="#14532d">磐田ライフハック iwata.enshu-lifehack.com</text>
+</svg>
