@@ -7,16 +7,20 @@ export const CSS_PATH = '/_network-directory.css';
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function validateDirectory(value) {
   if (!Array.isArray(value?.groups) || !value.groups.length) throw Error('Missing public directory');
-  const seen = new Set();
+  const seen = new Set(), ids = new Set(), keys = new Set();
   for (const group of value.groups) {
     if (!/^[a-z-]+$/.test(group.key) || typeof group.title !== 'string' || group.title.length > 200 || !Array.isArray(group.sites)) throw Error('Invalid directory group');
+    if (keys.has(group.key) || !group.title.trim() || !group.sites.length) throw Error('Invalid group');
+    keys.add(group.key);
     for (const site of group.sites) {
+      if (typeof site.id !== 'string' || !site.id.trim() || ids.has(site.id) || !site.name?.trim()) throw Error('Invalid site');
+      ids.add(site.id);
       const url = new URL(site.url);
       if (url.protocol !== 'https:' || url.username || url.password || seen.has(url.hostname) || typeof site.name !== 'string' || site.name.length > 200) throw Error('Invalid public site');
       seen.add(url.hostname);
     }
   }
-  if (seen.size < 59 || seen.size > 500) throw Error('Incomplete public directory');
+  if (!keys.has("core") || seen.size < 59 || seen.size > 500) throw Error('Incomplete public directory');
   return value;
 }
 export const CSS = `
@@ -82,27 +86,33 @@ export function renderDirectory(directory = snapshot, {expanded = false, home = 
   // Keep the existing directory order. Attribute only the family-home link.
   function siteLink(site) {
     if (site.id !== 'atawi-fudosan') return `<li><a href="${esc(site.url)}" data-network-site="${esc(site.id)}">${esc(site.name)}</a></li>`;
-    const href = 'https://fudosan.atawi.link/?utm_source=iwata-lifehack&utm_medium=referral&utm_campaign=jikka_karte&utm_content=' + (home ? 'directory' : 'footer');
+    const target = new URL(site.url);
+    for (const [key,value] of new URLSearchParams('utm_source=iwata-lifehack&utm_medium=referral&utm_campaign=jikka_karte&utm_content=' + (home ? 'directory' : 'footer'))) target.searchParams.set(key,value);
+    const href = target.href;
     return `<li><a href="${esc(href)}" data-network-site="atawi-fudosan" data-track-click="fudosan_transition"><span>磐田の実家を売るか、残すか<br>無料の実家カルテを見る <small>（${esc(site.name)}）</small></span></a></li>`;
   }
   const list = group => `<ul class="an-links${group.key === 'core' ? ' an-core' : ''}">` + group.sites.map(siteLink).join('') + '</ul>';
   const core = directory.groups.filter(g=>g.key==='core').map(list).join('');
   const groups = directory.groups.filter(g=>g.key!=='core').map(g=>`<section aria-label="${esc(g.title)}"><h3>${esc(g.title)}</h3>${list(g)}</section>`).join('');
-  return `<section id="atawi-network-directory" data-network-version="${VERSION}" aria-label="運営サイトの総合案内">${readingGuide(path,home)}<h2>運営サイト・ツール一覧</h2><p class="an-count">全${total}件のサイト・ツールを、同じ一覧から探せます。</p>${core}<details${expanded?' open':''}><summary>全サイト・ツールを見る（${total}件）</summary>${groups}</details><p><a class="an-index" href="${home?'/':PATH}">${home?'このサイトのトップへ戻る':'一覧を専用ページで開く'}</a></p></section>`;
+  return `<section id="atawi-network-directory" data-network-version="${VERSION}" data-directory-source="${directory === snapshot ? 'local' : 'dashboard'}" aria-label="運営サイトの総合案内">${readingGuide(path,home)}<h2>運営サイト・ツール一覧</h2><p class="an-count">全${total}件のサイト・ツールを、同じ一覧から探せます。</p>${core}<details${expanded?' open':''}><summary>全サイト・ツールを見る（${total}件）</summary>${groups}</details><p><a class="an-index" href="${home?'/':PATH}">${home?'このサイトのトップへ戻る':'一覧を専用ページで開く'}</a></p></section>`;
 }
-let cached = snapshot, refreshed = 0, pending;
-export function currentDirectory(ctx, {fetcher = fetch, now = Date.now()} = {}) {
-  if (now - refreshed > 600000 && !pending) {
-    refreshed = now;
-    pending = (async()=>{
-      try {
-        const response = await fetcher(SOURCE, {signal:AbortSignal.timeout(5000),headers:{accept:'application/json'}});
-        if (!response.ok) throw Error('Directory fetch failed');
-        cached = validateDirectory(await response.json());
-      } catch { /* Keep the validated last success or versioned snapshot. */ }
-      finally { pending = null; }
-    })();
-    ctx?.waitUntil?.(pending);
+let cached = snapshot, expires = 0;
+export async function currentDirectory(ctx, {fetcher = fetch, now = Date.now()} = {}) {
+  if (now < expires) return cached;
+  // Do not share outstanding fetches between Worker request contexts.
+  try {
+    const response = await fetcher(SOURCE, {
+      signal:AbortSignal.timeout(3000), headers:{accept:'application/json'},
+      credentials:'omit', referrerPolicy:'no-referrer'
+    });
+    if (!response.ok) throw Error('Directory unavailable');
+    const fresh = validateDirectory(await response.json());
+    if (now >= expires) {
+      cached = fresh;
+      expires = now + 300000;
+    }
+  } catch {
+    if (now >= expires) expires = now + 30000;
   }
   return cached;
 }
@@ -142,9 +152,10 @@ export async function withNetwork(context, next) {
   const path = new URL(request.url).pathname;
   if (!['GET','HEAD'].includes(request.method) || privatePath(path)) return next();
   if (path!==CSS_PATH && /\.(?:js|mjs|css|json|xml|txt|png|jpe?g|webp|avif|gif|svg|ico|woff2?|ttf|mp[34]|pdf|zip)$/i.test(path)) return next();
-  const directory = currentDirectory(context);
-  const direct = directoryResponse(request,directory);
-  if (direct) return direct;
+  if (path === CSS_PATH) return directoryResponse(request);
+  if (path === PATH || path === PATH.slice(0,-1)) return directoryResponse(request, await currentDirectory(context));
+  const refresh = currentDirectory(context);
+  const directory = cached;
   const response = await next();
   if (request.method!=='GET' || response.status!==200 || !response.headers.get('content-type')?.includes('text/html')) return response;
   if (typeof HTMLRewriter==='undefined') return response;
@@ -157,7 +168,7 @@ export async function withNetwork(context, next) {
       if (/^https:\/\/music\.atawi\.link\//.test(href)) el.setAttribute('href',href.replace('music.atawi.link','atawimusic.link'));
       if (/^https:\/\/banban\.atawi\.link\//.test(href)) el.setAttribute('href',href.replace('banban.atawi.link','bannan.atawi.link'));
     }})
-    .on('body',{element(el){el.onEndTag(tag=>{if(!present)tag.before(renderDirectory(directory,{path}),{html:true});});}})
+    .on('body',{element(el){el.onEndTag(async tag=>{if(!present)tag.before(renderDirectory(await refresh,{path}),{html:true});});}})
     .transform(response);
   const headers = new Headers(result.headers);
   headers.delete('Content-Length');headers.delete('ETag');
