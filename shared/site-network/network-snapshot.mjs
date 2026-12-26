@@ -6,6 +6,11 @@ export default {
       "title": "事業と信頼の中心",
       "sites": [
         {
+          "id": "atawi-tateuri",
+          "name": "TATEURI 建売",
+          "url": "https://tateuri.atawi.link/"
+        },
+        {
           "id": "atawi-fudosan",
           "name": "ATAWI FUDOSAN",
           "url": "https://fudosan.atawi.link/"
@@ -18,9 +23,60 @@ export default {
       ]
     },
     {
+      "key": "consult",
+      "title": "具体的な相談を受け止める",
+      "sites": [
+        {
+          "id": "atawi-kaigo",
+          "name": "ATAWI KAIGO",
+          "url": "https://kaigo.atawi.link/"
+        },
+        {
+          "id": "atawi-baikyaku",
+          "name": "ATAWI 不動産売却相談室",
+          "url": "https://baikyaku.atawi.link/"
+        },
+        {
+          "id": "atawi-ninbai",
+          "name": "ATAWI 任意売却相談室",
+          "url": "https://ninbai.atawi.link/"
+        },
+        {
+          "id": "atawi-shinchiku",
+          "name": "ATAWI 新築分譲住宅",
+          "url": "https://shinchikubukken.atawi.link/"
+        },
+        {
+          "id": "syakuya-net",
+          "name": "空き家を借家に",
+          "url": "https://syakuya.net/"
+        },
+        {
+          "id": "atawi-fudosan-guide",
+          "name": "ATAWI不動産屋ガイド",
+          "url": "https://fudosan-guide.atawi.link/"
+        },
+        {
+          "id": "atawi-takken",
+          "name": "不動産取引の確認帳",
+          "url": "https://takken.atawi.link/"
+        },
+        {
+          "id": "atawi-fudousan-checker",
+          "name": "不動産チェッカー",
+          "url": "https://fudousan-checker.atawi.link/"
+        }
+      ]
+    },
+    {
       "key": "daily",
       "title": "暮らしに役立ち、信頼を育てる",
       "sites": [
+        {
+          "id": "atawi-chika",
+          "name": "ATAWI 地価",
+          "url": "https://chika.atawi.link/"
+        },
         {
           "id": "morimachi-lifehack",
           "name": "森町ライフハック",
@@ -231,50 +287,24 @@ export default {
       ]
     },
     {
-      "key": "consult",
-      "title": "具体的な相談を受け止める",
-      "sites": [
-        {
-          "id": "atawi-baikyaku",
-          "name": "ATAWI 不動産売却相談室",
-          "url": "https://baikyaku.atawi.link/"
-        },
-        {
-          "id": "atawi-ninbai",
-          "name": "ATAWI 任意売却相談室",
-          "url": "https://ninbai.atawi.link/"
-        },
-        {
-          "id": "atawi-shinchiku",
-          "name": "ATAWI 新築分譲住宅",
-          "url": "https://shinchikubukken.atawi.link/"
-        },
-        {
-          "id": "atawi-tateuri",
-          "name": "TATEURI 建売",
-          "url": "https://tateuri.atawi.link/"
-        },
-        {
-          "id": "syakuya-net",
-          "name": "空き家を借家に",
-          "url": "https://syakuya.net/"
-        },
-        {
-          "id": "atawi-fudosan-guide",
-          "name": "ATAWI不動産屋ガイド",
-          "url": "https://fudosan-guide.atawi.link/"
-        },
-        {
-          "id": "atawi-kaigo",
-          "name": "ATAWI KAIGO",
-          "url": "https://kaigo.atawi.link/"
-        }
-      ]
-    },
-    {
       "key": "learning",
       "title": "知る楽しさで、長くつながる",
       "sites": [
+        {
+          "id": "atawi-nihonshi",
+          "name": "紡ぐATAWI日本史",
+          "url": "https://nihonshi.atawi.link/"
+        },
+        {
+          "id": "atawi-sekaishi",
+          "name": "紡ぐATAWI世界史",
+          "url": "https://sekaishi.atawi.link/"
+        },
+        {
+          "id": "atawi-rika",
+          "name": "観るATAWI理科",
+          "url": "https://rika.atawi.link/"
+        },
         {
           "id": "atawi-math",
           "name": "ATAWI数学",
@@ -319,22 +349,6 @@ export default {
           "id": "atawi-roller",
           "name": "ATAWI ROLLER",
           "url": "https://roller.atawi.link/"
-        }
-      ]
-    },
-    {
-      "key": "tools",
-      "title": "不動産の確認ツール",
-      "sites": [
-        {
-          "id": "tool-0",
-          "name": "不動産取引の確認帳",
-          "url": "https://takken.atawi.link/"
-        },
-        {
-          "id": "tool-1",
-          "name": "不動産チェッカー",
-          "url": "https://fudousan-checker.atawi.link/"
         }
       ]
     }
