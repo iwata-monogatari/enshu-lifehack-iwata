@@ -160,7 +160,19 @@ export async function withNetwork(context, next) {
   if (request.method!=='GET' || response.status!==200 || !response.headers.get('content-type')?.includes('text/html')) return response;
   if (typeof HTMLRewriter==='undefined') return response;
   let present = false;
+  // Supply the site's home icons only when the page has no icon of that kind.
+  let hasIcon = false;
   const result = legacyFooterRewriter(new HTMLRewriter(), directory)
+    .on('head link[rel]', {element(link) {
+      if (!link.getAttribute('href')?.trim()) return;
+      const rel = link.getAttribute('rel').toLowerCase().split(/\s+/);
+      if (rel.includes('icon')) hasIcon = true;
+    }})
+    .on('head', {element(head) {
+      head.onEndTag(end => {
+        if (!hasIcon) end.before('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', {html:true});
+      });
+    }})
     .on('#atawi-network-directory',{element(){present=true;}})
     .on('head',{element(el){el.append(`<link rel="stylesheet" href="${CSS_PATH}">`,{html:true});}})
     .on('footer a[href]',{element(el){
