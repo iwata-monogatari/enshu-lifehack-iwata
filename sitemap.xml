@@ -38,11 +38,11 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-school/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/parenting-support/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/pregnancy/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-promotion/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/mental-health-consulting/</loc></url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261228-iwata-sosaihi/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261228-iwata-sosaihi/cover.svg</image:loc><image:title>磐田市の葬祭費｜国保は1件5万円で令和6年度218件・1,090万円、請求は2年で消え、窓口は12月29日から6日休み</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261227-iwata-kougaku-ryouyouhi/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261227-iwata-kougaku-ryouyouhi/cover.svg</image:loc><image:title>磐田市の高額療養費｜医療費100万円で自己負担92,940円、月をまたぐと82,940円増え、申請は2年で消える</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261226-iwata-tokubetsu-jido-fuyo-teate/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261226-iwata-tokubetsu-jido-fuyo-teate/cover.svg</image:loc><image:title>磐田市の特別児童扶養手当｜1級月58,450円・年701,400円、12月請求と1月請求で58,450円の差、所得の境目は扶養1人で497万6千円</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261225-iwata-sports-taikai-hojokin/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261225-iwata-sports-taikai-hojokin/cover.svg</image:loc><image:title>磐田市のスポーツ大会等開催事業費補助金｜宿泊合計100人で対象、上限20万円は税抜40万円で満額・3年度で最大60万円</image:title></image:image></url>
