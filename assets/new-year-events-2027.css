@@ -78,24 +78,20 @@ body .outing p.source-note {margin:18px 0 0; font-size:14px; line-height:1.8; co
   .outing .days b {font-size:15px}
   .outing .days span {font-size:12px; letter-spacing:-.04em}
   .outing .summary-line {margin-top:19px; padding-bottom:0}
-  .outing #events article {grid-template-columns:36% minmax(0,1fr); grid-template-rows:auto auto auto; column-gap:12px; padding:13px 14px 9px}
-  .outing .when {grid-column:1/-1; grid-row:1; gap:0 10px; margin-bottom:8px}
+  .outing #events article {display:block; min-width:0; padding:0 0 9px}
+  .outing .event-art {border-radius:13px 13px 0 0; margin-bottom:12px}
+  .outing .when,.outing .what {padding-inline:14px}
+  .outing .when {gap:0 10px}
   .outing .when strong {font-size:17px}
-  .outing .event-art {grid-row:2 / 4; margin:0}
-  .outing .what {display:contents}
   body .outing .what :is(h3,.place) {word-break:keep-all; overflow-wrap:anywhere}
-  body .outing .what h3 {align-self:end; font-size:18px; line-height:1.45; text-wrap:balance}
+  body .outing .what h3 {font-size:19px; line-height:1.45; text-wrap:balance}
   body .outing .what .place {margin:4px 0 0; line-height:1.5}
-  .outing .what > :is(p:not(.place),.refs) {grid-column:1/-1}
   .outing .refs {gap:0 14px}
   .outing .after {font-size:14px}
   .outing .read-next {padding:16px}
 }
 @media(max-width:367px){
-  .outing #events article {padding-inline:11px; column-gap:10px}
-  .outing .event-art {grid-row:2}
-  body .outing .what h3 {align-self:center}
-  body .outing .what .place {grid-column:1/-1; margin-top:8px}
+  .outing .when,.outing .what {padding-inline:11px}
   .outing .days {grid-template-columns:repeat(5,minmax(0,1fr))}
   .outing #show-all {padding-inline:8px; font-size:13px}
   .outing .cover .caption {padding-inline:14px}
