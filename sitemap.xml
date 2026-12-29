@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://iwata.enshu-lifehack.com/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/author/oishi-hiroyuki/</loc><lastmod>2026-08-28</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/education/after-school-club/</loc><lastmod>2026-12-16</lastmod></url>
@@ -32,7 +32,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/child-allowance/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/child-vaccination/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/childbirth/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/childbirth/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/infant-health-check/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/marriage/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/family-grow/nursery-school/</loc><lastmod>2026-12-19</lastmod></url>
@@ -42,7 +42,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-promotion/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/mental-health-consulting/</loc></url>
@@ -78,7 +78,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/elderly-transportation/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/find-nursing-home/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/parents-care/long-term-care-insurance/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/cultural-facilities/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/find-parks/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/kids-playgrounds/</loc></url>
@@ -249,7 +249,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/family-grow/child-allowance-medical/</loc>
 
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20261230-iwata-shussan-ichijikin-byoin/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261230-iwata-shussan-ichijikin-byoin/cover.svg</image:loc><image:title>磐田市立総合病院の出産費用｜分娩介助料は改正案で19万円・休診日21万円、出産育児一時金50万円の合意書がないと退院時に全額用意</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261229-iwata-jido-teate-15nichi/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261229-iwata-jido-teate-15nichi/cover.svg</image:loc><image:title>磐田市の児童手当｜12月14〜20日生まれは1月4日が申請の勝負日、遅れると1月分1万5千円・第3子は3万円が消える</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261228-iwata-sosaihi/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261228-iwata-sosaihi/cover.svg</image:loc><image:title>磐田市の葬祭費｜国保は1件5万円で令和6年度218件・1,090万円、請求は2年で消え、窓口は12月29日から6日休み</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261227-iwata-kougaku-ryouyouhi/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261227-iwata-kougaku-ryouyouhi/cover.svg</image:loc><image:title>磐田市の高額療養費｜医療費100万円で自己負担92,940円、月をまたぐと82,940円増え、申請は2年で消える</image:title></image:image></url>
@@ -571,5 +572,4 @@
 <url><loc>https://iwata.enshu-lifehack.com/kurashi-calendar/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/iwata-sports-platform-20261209/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/play-out/hatsumode-hatsuuri-2027/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/play-out/new-year-events-2027/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
