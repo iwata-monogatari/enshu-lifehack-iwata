@@ -1,0 +1,108 @@
+/* 2026年末〜2027年始のお出かけ案内に限定 */
+body:not(.hub) main.outing {
+  --navy:#12364c; --warm:#a33b20; --edge:#d4dfdf;
+  color:#233843; padding-top:0; background:#fbfaf6;
+  font-variant-numeric:tabular-nums;
+}
+.outing [hidden] {display:none!important}
+.outing .route {display:flex; gap:9px; align-items:center; font-size:13px; flex-wrap:wrap; padding-block:3px}
+.outing a {text-underline-offset:.22em}
+.outing :is(.route,.refs,.after,.summary-line,.read-next) a {display:inline-flex; align-items:center; gap:4px; min-height:44px; font-weight:650}
+.outing :is(a,button):focus-visible {outline:3px solid #006fa3; outline-offset:3px}
+.outing .cover {display:grid; grid-template-columns:minmax(0,1fr) 52%; background:#fff0d9; border-radius:16px; overflow:hidden; align-items:stretch}
+.outing .caption {align-self:center; padding:26px clamp(20px,3vw,35px)}
+.outing .season {color:var(--warm); font-size:clamp(13px,1.65vw,16px); font-weight:750; line-height:1.6}
+.outing .cover h1 {font:800 clamp(31px,4.35vw,44px)/1.28 "Yu Mincho","Hiragino Mincho ProN",serif; color:var(--navy); margin:13px 0 15px; letter-spacing:.045em}
+body .outing .cover .lead {margin:0; color:#3c4141; line-height:1.8; font-size:16px}
+.outing .cover img {display:block; width:100%; height:100%; min-height:0; object-fit:cover; object-position:60% 60%}
+.outing #archive {margin-top:18px; border-left:4px solid var(--warm); background:#fff0d9; padding:12px}
+.outing #plan {margin:22px 0 0; scroll-margin-top:12px}
+.outing .plan-bar,.outing .summary-line,.outing .after {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0 10px}
+.outing h2 {font-size:21px; color:var(--navy); line-height:1.48; margin:0}
+.outing button {
+  font:inherit; color:var(--navy); padding:0; cursor:pointer; min-height:44px;
+  border:1px solid #afc4c8; border-radius:9px; background:#fff; touch-action:manipulation
+}
+.outing .days {display:grid; grid-template-columns:repeat(14,minmax(0,1fr)); gap:6px; margin-top:11px}
+.outing .days button {padding-block:6px; line-height:1.4}
+.outing .days b {display:block; font-size:16px}
+.outing .days span {display:block; font-size:12px; font-weight:650; margin-top:2px}
+.outing button.sat {color:#005b99}
+.outing button.holiday {color:#a02e1d; background:#fff6ee; border-color:#deb3a2}
+.outing button:hover {border-color:var(--navy); box-shadow:inset 0 0 0 1px var(--navy)}
+.outing #show-all {font-size:14px; font-weight:700; padding-inline:15px}
+.outing button[aria-pressed="true"] {color:#fff; background:var(--navy); border-color:var(--navy)}
+.outing .days button[aria-pressed="true"] {box-shadow:inset 0 -4px #f8ad43}
+.outing .summary-line {margin-top:24px; padding-bottom:7px; border-bottom:2px solid var(--navy)}
+.outing .summary-line a {font-size:14px}
+.outing #events article {
+  display:grid; grid-template-columns:13em minmax(0,1fr); border-bottom:1px solid var(--edge);
+  background:white; padding:24px 18px 16px; scroll-margin-top:16px
+}
+.outing #events article:target {box-shadow:inset 4px 0 #bb4a26}
+.outing .when {color:var(--warm); font-weight:700; line-height:1.6; padding-right:15px}
+.outing .when span {display:block; font-size:14px}
+.outing .when strong {font-size:20px; letter-spacing:.015em}
+.outing .what {border-left:1px solid var(--edge); padding-left:24px}
+body .outing .what h3 {font-size:21px; line-height:1.5; margin:0; color:var(--navy); text-wrap:pretty}
+body .outing .what p {margin:8px 0 0; line-height:1.85}
+body .outing .what .place {color:#52616a; font-size:14px; line-height:1.65; margin:4px 0 10px; font-weight:650}
+body .outing .what .aside {padding:10px 14px; font-size:15px; background:#fdf5e7; border-left:3px solid #c16d37}
+.outing .refs {display:flex; flex-wrap:wrap; gap:0 20px; margin-top:5px}
+body .outing .refs a {font-size:14px; text-decoration:underline; text-decoration-thickness:1px}
+.outing .refs a::after {content:"↗"; font-size:13px}
+.outing .after {margin:14px 0}
+.outing .read-next {background:#eef4f4; padding:18px 22px; border-radius:12px; display:grid; justify-items:start}
+.outing .read-next h2 {margin-bottom:7px; font-size:19px}
+.outing .read-next a {padding-block:6px}
+body .outing p.source-note {margin:18px 0 0; font-size:14px; line-height:1.8; color:#4d6068}
+@media(max-width:830px){
+  .outing .days {grid-template-columns:repeat(7,minmax(0,1fr))}
+  .outing #events article {grid-template-columns:12em minmax(0,1fr); padding-inline:14px}
+  .outing .what {padding-left:18px}
+}
+@media(max-width:690px){
+  .outing .cover {grid-template-columns:1fr}
+  .outing .cover img {grid-row:1; height:auto; aspect-ratio:2.35; object-position:50% 74%}
+  .outing .caption {padding:16px 19px 18px}
+  .outing .cover h1 {font-size:clamp(26px,5.7vw,32px); letter-spacing:.015em; margin:7px 0 8px}
+  .outing .cover h1 br {display:none}
+  .outing .cover h1 span {display:inline-block}
+  body .outing .cover .lead {font-size:15px; line-height:1.65}
+  .outing #plan {margin-top:16px}
+  .outing h2 {font-size:18px}
+  .outing .days {gap:4px; margin-top:9px}
+  .outing .days button {border-radius:6px}
+  .outing .days b {font-size:15px}
+  .outing .days span {font-size:12px; letter-spacing:-.04em}
+  .outing .summary-line {margin-top:19px; padding-bottom:0}
+  .outing #events article {display:block; padding:18px 15px 10px}
+  .outing .when {display:flex; align-items:baseline; flex-wrap:wrap; gap:1px 10px; padding:0; margin-bottom:3px}
+  .outing .when strong {font-size:17px}
+  .outing .what {border:0; padding:0}
+  body .outing .what h3 {font-size:19px}
+  .outing .refs {gap:0 14px}
+  .outing .after {font-size:14px}
+  .outing .read-next {padding:16px}
+}
+@media(max-width:367px){
+  .outing .days {grid-template-columns:repeat(5,minmax(0,1fr))}
+  .outing #show-all {padding-inline:8px; font-size:13px}
+  .outing .cover .caption {padding-inline:14px}
+  .outing .route {font-size:12px; gap:6px}
+  .outing .season {font-size:12px}
+  .outing .plan-bar h2 {font-size:16px}
+}
+@media(max-width:390px){
+  html.font-large header.site .wrap {flex-wrap:wrap; overflow:visible}
+  html.font-large header.site .tag {display:none}
+  html.font-large .outing .days {grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:345px){
+  html.font-large .outing .days {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media print{
+  header.site, .outing #plan, .outing .after, .outing .refs, .outing .read-next, .outing .route, .outing .summary-line a, footer, .fgo-managed-footer {display:none!important}
+  .outing #events article {break-inside:avoid; padding-block:10px}
+  .outing .cover img {height:200px}
+}
