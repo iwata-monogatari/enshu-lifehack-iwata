@@ -12,6 +12,47 @@ body.home main h2{line-height:1.45;font-size:clamp(1.15rem,2.05vw,1.42rem);borde
 body.home main :is([id],details){scroll-margin-block:16px}
 body.home :is(a,button,input,summary):focus-visible{outline:3px solid #c45408;outline-offset:3px}
 body.home header :focus-visible{outline-color:#ffdf79}
+/* 年末年始の案内は、既存の期限処理でリンクと余白を一緒に取り下げる。 */
+body.home .iwata-newyear{
+  display:grid;grid-template-columns:28% minmax(0,1fr) auto;align-items:center;
+  column-gap:clamp(14px,2.5vw,32px);margin-bottom:16px;padding-right:clamp(16px,3vw,36px);
+  overflow:hidden;color:#17374a;background:linear-gradient(110deg,#ffeed5,#fff8eb 73%,#ffedd2);
+  border:1px solid #dcad78;border-radius:16px;line-height:1.4
+}
+.iwata-newyear img{grid-row:1;align-self:stretch;width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 69%}
+.iwata-newyear .ny-info{min-width:0;padding:18px 0}
+.iwata-newyear .ny-period{display:flex;align-items:center;gap:10px;color:#983118;font-size:16px;font-weight:750}
+.iwata-newyear .ny-period b{font-size:13px;border:1px solid #ce8d77;border-radius:5px;padding:1px 7px;white-space:nowrap}
+.iwata-newyear strong{display:block;margin-block:5px;font:800 clamp(23px,3.05vw,35px)/1.3 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.025em}
+.iwata-newyear strong span{display:inline-block}
+.iwata-newyear .ny-topics{color:#554633;font-size:clamp(13px,1.5vw,15px)}
+.iwata-newyear .ny-go{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#aa3219;color:#fff;min-height:48px;padding:8px 20px;border-radius:24px;font-weight:750}
+.iwata-newyear .ny-go span{font-size:21px;line-height:1}
+body.home .iwata-newyear:hover{text-decoration:none;border-color:#aa3219}
+.iwata-newyear:is(:hover,:focus-visible) .ny-go{background:#80250f}
+@media(max-width:850px){
+  body.home .iwata-newyear{grid-template-columns:32% minmax(0,1fr);grid-template-rows:auto auto;row-gap:7px;margin-bottom:12px}
+  .iwata-newyear img{grid-row:1/3}
+  .iwata-newyear .ny-info{padding:12px 0 0}
+  .iwata-newyear strong{margin:4px 0 0}
+  .iwata-newyear .ny-topics{display:none}
+  .iwata-newyear .ny-go{justify-self:start;min-height:34px;margin-bottom:12px;padding:4px 14px;font-size:14px}
+}
+@media(max-width:560px){
+  body.home .iwata-newyear{grid-template-columns:41% minmax(0,1fr);padding-right:6px;column-gap:12px;border-radius:13px}
+  .iwata-newyear img{object-position:35% 60%}
+  .iwata-newyear .ny-weekday{display:none}
+  .iwata-newyear .ny-period{font-size:14px;gap:7px;flex-wrap:wrap}
+  .iwata-newyear .ny-period b{font-size:12px;padding-inline:5px}
+  .iwata-newyear strong{font-size:clamp(20px,5.9vw,26px)}
+  .iwata-newyear strong span{display:block}
+}
+@media(max-width:365px){
+  body.home .iwata-newyear{column-gap:9px}
+  .iwata-newyear .ny-period{font-size:13px;gap:5px}
+  .iwata-newyear .ny-go{font-size:13px;padding:4px 10px;gap:7px}
+  html.font-large .iwata-newyear strong{font-size:18px}
+}
 body.home .iwata-intro{display:grid;grid-template-columns:1.13fr 1fr;align-items:stretch;overflow:hidden;background:var(--paper);border-radius:18px;border:1px solid var(--edge)}
 .iwata-find{min-width:0;padding:clamp(22px,3vw,38px);align-self:center}
 body.home #home-title{font-size:clamp(1.9rem,3.4vw,2.65rem);color:var(--deep);margin:0 0 16px;line-height:1.25;letter-spacing:.03em}
