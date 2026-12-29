@@ -112,3 +112,49 @@ body .outing p.source-note {margin:18px 0 0; font-size:14px; line-height:1.8; co
   .outing #events article {break-inside:avoid; padding-block:10px}
   .outing .cover img {height:200px}
 }
+
+/* 会場と目的の選択 */
+.outing .days button[aria-current="date"] b {text-decoration:underline 3px #d78c26;text-underline-offset:3px}
+.outing .purposes {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-top:16px}
+.outing .purposes button {font-size:15px;line-height:1.4;font-weight:650;border-radius:24px;padding:5px 2px;text-wrap:balance}
+.outing .plan-tools,.outing .plan-tools label {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.outing .plan-tools {justify-content:space-between;margin-top:12px}
+.outing .plan-tools label {font-size:15px;font-weight:700;color:var(--navy);min-width:0}
+.outing #venue {font:inherit;font-weight:500;font-size:16px;min-height:44px;background:white;border:1px solid #afc4c8;border-radius:9px;color:var(--navy);padding:5px 9px;max-width:100%}
+.outing #venue:focus-visible {outline:3px solid #006fa3;outline-offset:2px}
+.outing .plan-tools .line-share {display:inline-flex;align-items:center;justify-content:center;background:#087345;color:#fff;font-size:14px;min-height:44px;border-radius:9px;padding:0 15px;font-weight:700;text-decoration:none}
+.outing .plan-tools .line-share:hover {background:#005b35;text-decoration:underline}
+.outing .summary-line h2 {text-wrap:balance;overflow-wrap:anywhere}
+.outing .summary-line {margin-top:16px}
+.outing #no-events {padding:14px;border-radius:9px;background:#fff0d9;margin-top:12px}
+body .outing #no-events p {margin:0 0 10px}
+.outing #reset-plan {padding-inline:14px;font-weight:700}
+.outing #no-events:not([hidden]) + .art-note {display:none}
+.outing .also {margin:12px 0 6px;background:#eef4f4;padding:12px 15px;border-radius:9px;font-size:15px;line-height:1.7}
+.outing .also ul {margin:6px 0 8px;padding:0 0 0 1.3em}
+.outing .also li {margin:5px 0}
+.outing .also a,.outing .aside a {text-decoration:underline}
+body .outing .refs .line-item {color:#096a43}
+@media(max-width:830px){
+  .outing .purposes {grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+}
+@media(max-width:530px){
+  .outing .purposes button {font-size:clamp(12px,3.34vw,15px)}
+  .outing .plan-tools {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+  .outing .plan-tools label {display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px;font-size:14px}
+  .outing #venue {min-width:0;width:100%;padding-inline:4px}
+  .outing .plan-tools .line-share {font-size:13px;padding-inline:9px}
+}
+@media(max-width:365px){
+  .outing .purposes {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .outing .purposes button {font-size:14px}
+  .outing .plan-tools {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:470px){
+  html.font-large .outing .purposes {grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.font-large .outing .plan-tools {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:420px){
+  .outing .plan-tools:has(option[value="ryuyo"]:checked) {grid-template-columns:minmax(0,1fr)}
+}
+.outing #result-title span {display:inline-block;max-width:100%;vertical-align:top}
