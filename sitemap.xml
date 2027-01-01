@@ -42,7 +42,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/adult-vaccination/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/dental-care/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/disability-welfare/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/find-hospitals/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-checkups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/health-promotion/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/health-medical/mental-health-consulting/</loc></url>
@@ -111,7 +111,7 @@
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/start-business/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/start-farming/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/work-life/subsidies/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/tax/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/life/work-life/tax/</loc><lastmod>2027-01-01</lastmod></url>
   <url>
 
     <loc>https://iwata.enshu-lifehack.com/life/work-life/tax-guide/</loc>
@@ -144,7 +144,7 @@
 
     <loc>https://iwata.enshu-lifehack.com/life/housing/property-tax/</loc>
 
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
 
   </url>
   <url>
@@ -389,7 +389,8 @@
   <url><loc>https://iwata.enshu-lifehack.com/links/</loc></url>
   <url><loc>https://iwata.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/</loc></url>
   <!-- BLOG:START 以下は scripts/build_blog.py が生成する。手で編集しない -->
-  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://iwata.enshu-lifehack.com/blog/20270101-iwata-shokyaku-shisan-shinkoku/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20270101-iwata-shokyaku-shisan-shinkoku/cover.svg</image:loc><image:title>磐田市の償却資産申告｜2027年は免税点が150万円から180万円へ、課税標準165万円なら税額2万3,100円が0円に・申告は2月1日まで</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261231-iwata-nenmatsu-gomi-clean-center/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261231-iwata-nenmatsu-gomi-clean-center/cover.svg</image:loc><image:title>磐田市の年末年始ごみ｜クリーンセンターは12月31日〜1月3日休場、持ち込み再開は1月4日で100kg1,570円・集積所なら料金なし</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261230-iwata-shussan-ichijikin-byoin/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261230-iwata-shussan-ichijikin-byoin/cover.svg</image:loc><image:title>磐田市立総合病院の出産費用｜分娩介助料は改正案で19万円・休診日21万円、出産育児一時金50万円の合意書がないと退院時に全額用意</image:title></image:image></url>
   <url><loc>https://iwata.enshu-lifehack.com/blog/20261229-iwata-jido-teate-15nichi/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://iwata.enshu-lifehack.com/blog/20261229-iwata-jido-teate-15nichi/cover.svg</image:loc><image:title>磐田市の児童手当｜12月14〜20日生まれは1月4日が申請の勝負日、遅れると1月分1万5千円・第3子は3万円が消える</image:title></image:image></url>
